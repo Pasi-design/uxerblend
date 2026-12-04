@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — UXerBlend®</title>
+<meta name="description" content="Tell UXerBlend what you are building. Send a message about UI/UX design, web development, website revamps, Meta ads or a free web audit. We usually reply within a day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+body{animation:pgIn .7s var(--ease) both}
+@keyframes pgIn{from{opacity:0}to{opacity:1}}
+.pg-hero{position:relative;padding:152px 0 30px;overflow:hidden}
+.pg-hero:before{content:"";position:absolute;width:900px;height:900px;left:-340px;top:-380px;border-radius:50%;background:radial-gradient(circle,rgba(12,110,116,.13),rgba(244,120,29,.1) 55%,transparent 70%);filter:blur(30px);pointer-events:none}
+.pg-hero h1{font-size:clamp(42px,5.4vw,78px);line-height:1.03;letter-spacing:-.06em;margin:0 0 22px;max-width:14ch;position:relative}
+.pg-hero h1 em{font-style:normal;color:var(--orange)}
+.pg-hero .lede{font-size:18px;line-height:1.75;max-width:52ch;color:var(--ink-soft);position:relative}
+.ct-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(28px,4vw,56px);align-items:start;padding:34px 0 110px}
+.ct-side{position:sticky;top:104px;display:grid;gap:18px}
+/* route art */
+.route{position:relative;border-radius:26px;background:#171817;overflow:hidden;aspect-ratio:400/260;box-shadow:0 40px 80px -40px rgba(20,20,20,.6)}
+.route:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.1) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 85%);mask-image:radial-gradient(ellipse at 50% 50%,#000 30%,transparent 85%)}
+.route:after{content:"";position:absolute;width:60%;aspect-ratio:1;right:-12%;top:-30%;border-radius:50%;background:radial-gradient(circle,rgba(244,120,29,.35),transparent 65%);filter:blur(20px)}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.route .dash{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1.6;stroke-dasharray:3 6;stroke-linecap:round}
+.route .trail{fill:none;stroke:url(#rg);stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;animation:rtTrail 7s linear infinite}
+@keyframes rtTrail{0%{stroke-dashoffset:1;opacity:1}62%{stroke-dashoffset:0;opacity:1}82%{stroke-dashoffset:0;opacity:1}92%,100%{stroke-dashoffset:0;opacity:0}}
+.route .plane{filter:drop-shadow(0 4px 8px rgba(244,120,29,.6))}
+.rt-chip{position:absolute;z-index:3;padding:.55em .95em;border-radius:99px;background:rgba(255,255,255,.95);color:#141414;font:600 11.5px/1 'Space Grotesk',sans-serif;opacity:0;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.6)}
+.rt-chip i{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;background:var(--c)}
+.rt-chip.c1{left:14%;top:52%;--c:var(--orange);animation:rtC1 7s infinite}
+.rt-chip.c2{left:43%;top:50%;--c:var(--teal);animation:rtC2 7s infinite}
+.rt-chip.c3{left:58%;top:19%;--c:var(--terracotta);animation:rtC3 7s infinite}
+@keyframes rtC1{0%,6%{opacity:0;transform:translateY(8px)}12%,34%{opacity:1;transform:none}40%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes rtC2{0%,26%{opacity:0;transform:translateY(8px)}32%,52%{opacity:1;transform:none}58%,100%{opacity:0;transform:translateY(-6px)}}
+@keyframes rtC3{0%,48%{opacity:0;transform:translateY(8px)}54%,78%{opacity:1;transform:none}84%,100%{opacity:0;transform:translateY(-6px)}}
+.rt-end{position:absolute;right:3%;top:10%;width:15%;aspect-ratio:1;z-index:2;display:grid;place-items:center}
+.rt-end:before,.rt-end:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--orange);opacity:0;animation:rtPing 7s ease-out infinite}
+.rt-end:after{animation-delay:.25s}
+@keyframes rtPing{0%,62%{opacity:0;transform:scale(.5)}64%{opacity:.9}86%,100%{opacity:0;transform:scale(1.9)}}
+.rt-end span{position:relative;width:62%;aspect-ratio:1;border-radius:50%;background:var(--orange);display:grid;place-items:center;animation:rtEnv 7s infinite}
+.rt-end svg{position:static;width:58%;height:58%}
+@keyframes rtEnv{0%,60%{transform:scale(1)}66%{transform:scale(1.25) rotate(-8deg)}72%,100%{transform:scale(1)}}
+.rt-sent{position:absolute;left:50%;bottom:7%;transform:translateX(-50%);padding:.7em 1.2em;border-radius:99px;background:rgba(52,210,122,.14);color:#7ee2a6;border:1px solid rgba(126,226,166,.35);font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.06em;opacity:0;animation:rtSent 7s infinite;white-space:nowrap}
+@keyframes rtSent{0%,64%{opacity:0;transform:translate(-50%,8px)}70%,86%{opacity:1;transform:translate(-50%,0)}92%,100%{opacity:0}}
+/* info cards */
+.info{display:grid;gap:12px}
+.ic{display:flex;align-items:center;gap:16px;padding:18px 20px;background:#fff;border:1px solid var(--line-strong);border-radius:18px;transition:transform .35s var(--ease),border-color .35s,box-shadow .35s}
+a.ic:hover{transform:translateY(-3px);border-color:rgba(244,120,29,.5);box-shadow:0 18px 36px -22px rgba(20,20,20,.4)}
+.ic .i{width:46px;height:46px;border-radius:14px;flex-shrink:0;display:grid;place-items:center;background:var(--bg,rgba(244,120,29,.12));color:var(--c,var(--orange))}
+.ic .i svg{width:22px;height:22px}
+.ic small{display:block;font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px}
+.ic b{font:600 16px/1.25 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.ic .live{width:9px;height:9px;border-radius:50%;background:#34d27a;margin-left:auto;flex-shrink:0;animation:fgLive 1.8s infinite}
+@keyframes fgLive{70%{box-shadow:0 0 0 9px rgba(52,210,122,0)}0%{box-shadow:0 0 0 0 rgba(52,210,122,.6)}100%{box-shadow:0 0 0 0 rgba(52,210,122,0)}}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{padding:11px 18px;border-radius:99px;border:1px solid var(--line-strong);background:#fff;font:600 13.5px/1 'Space Grotesk',sans-serif;transition:background .3s,color .3s,transform .3s}
+.soc a:hover{background:var(--ink);color:#fff;transform:translateY(-2px)}
+/* form */
+.fcard{position:relative;background:#fff;border:1px solid var(--line-strong);border-radius:28px;padding:clamp(24px,3.4vw,42px);box-shadow:0 40px 90px -50px rgba(20,20,20,.45);overflow:hidden}
+.fcard:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:linear-gradient(90deg,var(--orange),var(--amber),var(--teal))}
+.fcard h2{font:700 clamp(26px,2.6vw,34px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.045em;margin:0 0 8px}
+.fcard .sub{font-size:15px;margin-bottom:26px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{position:relative;margin-bottom:14px}
+.fld input,.fld textarea,.fld select{width:100%;padding:26px 16px 10px;border:1.5px solid var(--line-strong);border-radius:14px;background:#fff;font:500 15.5px/1.4 'Inter',sans-serif;color:var(--ink);outline:none;transition:border-color .25s,box-shadow .25s;appearance:none;-webkit-appearance:none}
+.fld textarea{min-height:140px;resize:vertical;padding-top:30px}
+.fld label{position:absolute;left:17px;top:19px;font:500 15px/1 'Inter',sans-serif;color:#8c8981;pointer-events:none;transition:all .22s var(--ease);transform-origin:left top}
+.fld input:focus+label,.fld input:not(:placeholder-shown)+label,.fld textarea:focus+label,.fld textarea:not(:placeholder-shown)+label,.fld.sel label{top:9px;font-size:11px;letter-spacing:.04em;color:var(--orange)}
+.fld input:focus,.fld textarea:focus,.fld select:focus{border-color:var(--orange);box-shadow:0 0 0 4px rgba(244,120,29,.14)}
+.fld select{padding-top:27px;background-image:linear-gradient(45deg,transparent 50%,#8c8981 50%),linear-gradient(135deg,#8c8981 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;cursor:pointer}
+.fld .err{display:none;margin-top:6px;font-size:12.5px;color:#d6342f}
+.fld.bad input,.fld.bad textarea{border-color:#e5484d;box-shadow:0 0 0 4px rgba(229,72,77,.1)}
+.fld.bad .err{display:block}
+.fld.bad{animation:shake .4s}
+@keyframes shake{20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+.cnt{position:absolute;right:14px;bottom:12px;font:500 11px/1 'JetBrains Mono',monospace;color:#8c8981}
+.glab{display:block;font:600 13px/1 'Space Grotesk',sans-serif;letter-spacing:-.01em;margin:22px 0 12px}
+.glab small{font:500 12px/1 'Inter',sans-serif;color:#8c8981;margin-left:6px}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:11px 16px;border-radius:99px;border:1.5px solid var(--line-strong);background:#fff;font:600 13.5px/1 'Space Grotesk',sans-serif;color:var(--ink);cursor:pointer;transition:all .25s var(--ease);user-select:none}
+.chip:hover{border-color:var(--ink);transform:translateY(-2px)}
+.chip .ck{width:0;overflow:hidden;transition:width .25s var(--ease);display:inline-flex}
+.chip .ck svg{width:13px;height:13px;flex-shrink:0}
+.chip[aria-pressed="true"],.chip[aria-checked="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chip[aria-pressed="true"] .ck,.chip[aria-checked="true"] .ck{width:13px}
+.chip.free[aria-pressed="true"]{background:var(--teal);border-color:var(--teal)}
+.audit{display:flex;align-items:center;gap:14px;margin-top:22px;padding:16px 18px;border-radius:18px;background:linear-gradient(135deg,rgba(12,110,116,.09),rgba(12,110,116,.02));border:1px solid rgba(12,110,116,.28);cursor:pointer}
+.audit b{display:block;font:600 15px/1.2 'Space Grotesk',sans-serif}
+.audit span.t{font-size:13px;color:var(--ink-soft);line-height:1.45}
+.sw{margin-left:auto;position:relative;width:46px;height:26px;border-radius:99px;background:#d9d6cf;flex-shrink:0;transition:background .3s}
+.sw:after{content:"";position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.25);transition:transform .35s var(--ease)}
+.audit[aria-checked="true"] .sw{background:var(--teal)}
+.audit[aria-checked="true"] .sw:after{transform:translateX(20px)}
+.grow{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease),margin .5s}
+.grow>div{overflow:hidden;min-height:0}
+.grow.open{grid-template-rows:1fr;margin-top:14px}
+.hp{position:absolute!important;left:-9999px;opacity:0;height:0;width:0}
+.send{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:24px}
+.btn-send{position:relative;min-width:190px;justify-content:center;font-size:16px;padding:17px 30px;border:0;cursor:pointer;overflow:hidden}
+.btn-send .lab{display:inline-flex;align-items:center;gap:10px;transition:transform .4s var(--ease),opacity .3s}
+.btn-send .spin{position:absolute;left:50%;top:50%;width:20px;height:20px;margin:-10px;border-radius:50%;border:2.5px solid rgba(255,255,255,.35);border-top-color:#fff;opacity:0;animation:spin .8s linear infinite;animation-play-state:paused}
+@keyframes spin{to{transform:rotate(360deg)}}
+.btn-send.busy .lab{transform:translateY(-140%);opacity:0}
+.btn-send.busy .spin{opacity:1;animation-play-state:running}
+.send small{font-size:12.5px;color:var(--ink-soft);max-width:30ch;line-height:1.5}
+.fcard.sent form,.fcard.sent h2,.fcard.sent .sub{display:none}
+.ok{display:none;text-align:center;padding:30px 10px 14px}
+.fcard.sent .ok{display:block;animation:okIn .7s var(--ease) both}
+@keyframes okIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.ok .badge{width:96px;height:96px;margin:0 auto 24px}
+.ok .badge circle{fill:rgba(52,210,122,.12);stroke:#34d27a;stroke-width:3;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .9s .1s var(--ease) forwards}
+.ok .badge path{fill:none;stroke:#34d27a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;animation:draw .6s .8s var(--ease) forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.ok h3{font:700 30px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.045em;margin:0 0 10px}
+.ok p{max-width:42ch;margin:0 auto 22px;line-height:1.7}
+.ok .note{font-size:13px;color:var(--ink-soft)}
+canvas#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:400}
+/* FAQ */
+.faq-sec{background:#f3f0e9;padding:clamp(80px,9vw,130px) 0}
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(30px,5vw,70px);align-items:start}
+.faq-grid h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.055em;line-height:1.04;margin:0 0 18px}
+.faq-grid>div:first-child p{font-size:17px;line-height:1.75;max-width:40ch}
+.faq{display:grid;gap:12px}
+.fq{background:#fff;border:1px solid var(--line-strong);border-radius:20px;overflow:hidden;transition:border-color .3s,box-shadow .3s}
+.fq.open{border-color:rgba(244,120,29,.55);box-shadow:0 24px 44px -30px rgba(244,120,29,.55)}
+.fq button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 24px;border:0;background:none;text-align:left;font:600 17px/1.3 'Space Grotesk',sans-serif;letter-spacing:-.025em;color:var(--ink);cursor:pointer}
+.fq .pl{position:relative;width:30px;height:30px;border-radius:50%;background:var(--paper-dim);flex-shrink:0;transition:background .3s,transform .4s var(--ease)}
+.fq .pl:before,.fq .pl:after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:var(--ink);border-radius:2px;transition:transform .4s var(--ease),background .3s}
+.fq .pl:after{transform:rotate(90deg)}
+.fq.open .pl{background:var(--orange);transform:rotate(180deg)}
+.fq.open .pl:before,.fq.open .pl:after{background:#fff}.fq.open .pl:after{transform:rotate(0)}
+.fq .pn{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.fq.open .pn{grid-template-rows:1fr}
+.fq .pn>div{overflow:hidden;min-height:0}
+.fq .pn p{padding:0 24px 24px;font-size:15.5px;line-height:1.75;max-width:60ch}
+@media(max-width:980px){.ct-grid,.faq-grid{grid-template-columns:1fr}.ct-side{position:static}.pg-hero{padding-top:128px}}
+@media(max-width:560px){.frow{grid-template-columns:1fr;gap:0}.btn-send{width:100%}}
+@media(prefers-reduced-motion:reduce){.route .trail{animation:none;stroke-dashoffset:0}.rt-chip,.rt-end:before,.rt-end:after,.rt-end span,.rt-sent{animation:none}.rt-sent{opacity:1}.ic .live{animation:none}}
+
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="logo" aria-label="UXerBlend home">
+      <img class="logo-img" alt="UXerBlend logo">
+    </a>
+    <div class="nav-links-wrap" id="navLinksWrap">
+      <div class="nav-links">
+        <a href="index.html#audit">Audit</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Start a project <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="pg-hero">
+    <div class="wrap">
+      <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>Contact</div>
+      <h1>Let's build something <em>people love.</em></h1>
+      <p class="lede">Tell us what you're building, what's not working, or just what you're curious about. A real person from the studio will read it and reply, usually within a day.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap ct-grid">
+      <aside class="ct-side">
+        <div class="route" aria-hidden="true">
+  <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+    <defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#2fb8c0"/><stop offset="1" stop-color="#f4781d"/></linearGradient></defs>
+    <path class="dash" d="M24 214 C70 100 130 250 190 150 S290 40 350 62"/>
+    <path class="trail" pathLength="1" d="M24 214 C70 100 130 250 190 150 S290 40 350 62"/>
+    <circle cx="24" cy="214" r="5" fill="#2fb8c0"/>
+    <g class="plane">
+      <path d="M13 0 L-11 -9 L-5 0 L-11 9 Z" fill="#fff"/><path d="M13 0 L-5 0 L-11 9 Z" fill="#f9c9a0"/>
+      <animateMotion dur="7s" repeatCount="indefinite" rotate="auto" calcMode="linear" keyPoints="0;1;1" keyTimes="0;.62;1" path="M24 214 C70 100 130 250 190 150 S290 40 350 62"/>
+      <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.62;.68;1" dur="7s" repeatCount="indefinite"/>
+    </g>
+  </svg>
+  <span class="rt-chip c1"><i></i>Your idea</span><span class="rt-chip c2"><i></i>A short brief</span><span class="rt-chip c3"><i></i>Your budget</span>
+  <div class="rt-end"><span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span></div>
+  <div class="rt-sent">✓ DELIVERED TO UXERBLEND</div>
+</div>
+        <div class="info">
+          <a class="ic" href="mailto:hello@uxerblend.com" style="--c:var(--orange);--bg:rgba(244,120,29,.12)"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><small>Email</small><b>hello@uxerblend.com</b></div></a>
+          <div class="ic" style="--c:var(--teal);--bg:rgba(12,110,116,.12)"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Response time</small><b>We usually reply within a day</b></div><span class="live"></span></div>
+          <a class="ic" href="index.html#audit" style="--c:var(--terracotta);--bg:rgba(186,106,59,.14)"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></span><div><small>Not ready to talk?</small><b>Get a free web audit first</b></div></a>
+        </div>
+        <div class="soc"><a href="#">Dribbble</a><a href="#">LinkedIn</a><a href="#">Instagram</a></div>
+      </aside>
+
+      <div class="fcard" id="fcard">
+        <h2>Start a project</h2>
+        <p class="sub">Share a few details. The more you tell us, the more useful our first reply will be.</p>
+        <form id="contactForm" novalidate data-endpoint="">
+          <div class="frow">
+            <div class="fld" data-f="name"><input id="fName" name="name" type="text" placeholder=" " autocomplete="name" required><label for="fName">Your name *</label><div class="err">Please tell us your name.</div></div>
+            <div class="fld" data-f="email"><input id="fEmail" name="email" type="email" placeholder=" " autocomplete="email" required><label for="fEmail">Email address *</label><div class="err">Please enter a valid email.</div></div>
+          </div>
+          <div class="fld"><input id="fCo" name="company" type="text" placeholder=" " autocomplete="organization"><label for="fCo">Company or website (optional)</label></div>
+
+          <span class="glab">What do you need? <small>Pick any</small></span>
+          <div class="chips" id="svcChips"><button type="button" class="chip" data-svc="UI/UX for web &amp; mobile app" aria-pressed="false"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>UI/UX for web &amp; mobile app</button><button type="button" class="chip" data-svc="Website revamp" aria-pressed="false"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Website revamp</button><button type="button" class="chip" data-svc="Web development" aria-pressed="false"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Web development</button><button type="button" class="chip" data-svc="Design system" aria-pressed="false"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Design system</button><button type="button" class="chip" data-svc="Social media &amp; Meta ads" aria-pressed="false"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Social media &amp; Meta ads</button></div>
+
+          <div class="audit" id="auditTg" role="switch" tabindex="0" aria-checked="false">
+            <div><b>Include a free website &amp; app audit</b><span class="t">Simple sites and apps are audited free. Bigger ones are priced by complexity.</span></div>
+            <span class="sw"></span>
+          </div>
+          <div class="grow" id="auditGrow"><div>
+            <div class="fld" style="margin:14px 0 0"><input id="fUrl" name="audit_url" type="url" placeholder=" "><label for="fUrl">Link to your website or app</label></div>
+          </div></div>
+
+          <span class="glab">Rough budget <small>Optional</small></span>
+          <div class="chips" id="budChips" role="radiogroup" aria-label="Budget"><button type="button" class="chip" role="radio" aria-checked="false" data-bud="Not sure yet"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Not sure yet</button><button type="button" class="chip" role="radio" aria-checked="false" data-bud="Under $500"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>Under $500</button><button type="button" class="chip" role="radio" aria-checked="false" data-bud="$500 – $2K"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>$500 – $2K</button><button type="button" class="chip" role="radio" aria-checked="false" data-bud="$2K – $5K"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>$2K – $5K</button><button type="button" class="chip" role="radio" aria-checked="false" data-bud="$5K+"><span class="ck"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span>$5K+</button></div>
+
+          <div class="fld sel" style="margin-top:22px"><select id="fTime" name="timeline"><option value="">Select a timeline</option><option>As soon as possible</option><option>Within 1 to 2 months</option><option>3 months or more</option><option>Just exploring</option></select><label for="fTime">Timeline</label></div>
+
+          <div class="fld" data-f="msg"><textarea id="fMsg" name="message" placeholder=" " maxlength="1000" required></textarea><label for="fMsg">Tell us about your project *</label><span class="cnt" id="cnt">0 / 1000</span><div class="err">Please add a few details (at least 10 characters).</div></div>
+
+          <input class="hp" type="text" name="website_hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="send">
+            <button type="submit" class="btn btn-primary btn-send" id="sendBtn"><span class="lab">Send message <span class="btn-arrow">→</span></span><span class="spin"></span></button>
+            <small>We only use your details to reply to you.</small>
+          </div>
+        </form>
+
+        <div class="ok" id="okPanel" role="status" aria-live="polite">
+          <svg class="badge" viewBox="0 0 100 100"><circle pathLength="1" cx="50" cy="50" r="44"/><path pathLength="1" d="M30 52l14 14 27-30"/></svg>
+          <h3 id="okTitle">Message ready!</h3>
+          <p id="okText"></p>
+          <p class="note" id="okNote"></p>
+          <button type="button" class="btn btn-ghost" id="againBtn">Send another message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-sec">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>Good to know</div>
+        <h2>Questions we <span class="hl-orange">often get.</span></h2>
+        <p>Can't find your answer? Send us a message above or email hello@uxerblend.com.</p>
+      </div>
+      <div class="faq reveal" id="faq"><div class="fq open"><button type="button" aria-expanded="true"><span>How does the free audit work?</span><span class="pl"></span></button><div class="pn"><div><p>Send us the link to your website or app. For simple sites and apps (like a landing page or up to about 5 screens) we send back a quick report with your top issues and a score, free of charge. Bigger or more complex products are priced by complexity: the Full audit is $30 and the Deep-dive starts from $100. We always confirm the price before any work starts.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>What do you need to get started?</span><span class="pl"></span></button><div class="pn"><div><p>Just a short brief: what you are building, who it is for, any links to your current site or app, and a rough timeline or budget. Not sure about some of it? Tell us what you have and we will help shape the rest on a quick call.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>Do you design for both websites and mobile apps?</span><span class="pl"></span></button><div class="pn"><div><p>Yes. We design and prototype for the web and for iOS and Android mobile apps, and we build the web front-end, so the design and the code come from the same team.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>Our website is old and not converting. Can you help?</span><span class="pl"></span></button><div class="pn"><div><p>That is exactly what our website revamps are for. We start with an audit to find what is holding the site back, then redesign it around clearer messaging, faster pages and calls to action that get clicked.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>Do you also run social media and Meta ads?</span><span class="pl"></span></button><div class="pn"><div><p>We do social media marketing and complete Meta ad campaign setup for Facebook and Instagram: pixel and tracking, audience targeting, creatives, budgets, A/B tests and reporting.</p></div></div></div><div class="fq"><button type="button" aria-expanded="false"><span>How soon will I hear back?</span><span class="pl"></span></button><div class="pn"><div><p>We usually reply within a day. If you need something sooner, say so in your message and we will do our best.</p></div></div></div></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="cta-band reveal">
+      <h2>Not sure where to start? <span class="hl-orange">Start with an audit.</span></h2>
+      <p>We'll look at your site or app and show you what's holding it back. Free for simple sites and apps.</p>
+      <div class="hero-ctas">
+        <a href="index.html#audit" class="btn btn-primary">See the audit options <span class="btn-arrow">→</span></a>
+        <a href="about.html" class="btn btn-ghost">About the studio</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo" aria-label="UXerBlend home">
+          <img class="logo-img footer-logo-img" alt="UXerBlend logo">
+        </a>
+        <p style="max-width:34ch; margin-top:16px; font-size:14.5px;">A UI/UX design and web development studio, blending research, interfaces and code into products people enjoy.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="about.html">About us</a>
+          <a href="index.html#audit">Audit</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#process">Process</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#pricing">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="contact.html">Contact us</a>
+          <a href="mailto:hello@uxerblend.com">hello@uxerblend.com</a>
+          <a href="contact.html">Start a project</a>
+        </div>
+        <div class="footer-col">
+          <h4>Elsewhere</h4>
+          <a href="#">Dribbble</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> UXerBlend. All rights reserved.</span>
+      <span class="mono">Design × Development</span>
+    </div>
+  </div>
+</footer>
+
+<canvas id="confetti" aria-hidden="true" style="display:none"></canvas>
+<script src="site.js"></script>
+<script>
+(function(){
+  const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+  const form=$('#contactForm'), card=$('#fcard'), reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* chips */
+  $$('#svcChips .chip').forEach(c=>c.addEventListener('click',()=>c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true')));
+  const buds=$$('#budChips .chip');
+  buds.forEach(c=>c.addEventListener('click',()=>{ const was=c.getAttribute('aria-checked')==='true'; buds.forEach(x=>x.setAttribute('aria-checked','false')); if(!was) c.setAttribute('aria-checked','true'); }));
+
+  /* audit toggle */
+  const tg=$('#auditTg'), grow=$('#auditGrow');
+  function setAudit(on){ tg.setAttribute('aria-checked',on?'true':'false'); grow.classList.toggle('open',on); if(on) setTimeout(()=>$('#fUrl').focus({preventScroll:true}),350); }
+  tg.addEventListener('click',()=>setAudit(tg.getAttribute('aria-checked')!=='true'));
+  tg.addEventListener('keydown',e=>{ if(e.key===' '||e.key==='Enter'){ e.preventDefault(); tg.click(); } });
+  if(location.hash==='#audit') setAudit(true);
+
+  /* counter */
+  const msg=$('#fMsg'), cnt=$('#cnt');
+  msg.addEventListener('input',()=>cnt.textContent=msg.value.length+' / 1000');
+
+  /* validation */
+  const fields={ name:{el:$('#fName'),ok:v=>v.trim().length>1}, email:{el:$('#fEmail'),ok:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())}, msg:{el:msg,ok:v=>v.trim().length>=10} };
+  function check(k,show){ const f=fields[k], wrap=f.el.closest('.fld'), good=f.ok(f.el.value); if(show){ wrap.classList.remove('bad'); void wrap.offsetWidth; if(!good) wrap.classList.add('bad'); } return good; }
+  Object.keys(fields).forEach(k=>{ fields[k].el.addEventListener('blur',()=>{ if(fields[k].el.value) check(k,true); }); fields[k].el.addEventListener('input',()=>{ const w=fields[k].el.closest('.fld'); if(w.classList.contains('bad')&&fields[k].ok(fields[k].el.value)) w.classList.remove('bad'); }); });
+
+  /* confetti */
+  function confetti(){
+    if(reduce) return; const cv=$('#confetti'); cv.style.display='block'; const ctx=cv.getContext('2d'); const dpr=Math.min(devicePixelRatio||1,2);
+    cv.width=innerWidth*dpr; cv.height=innerHeight*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+    const cols=['#f4781d','#f3921f','#0c6e74','#2fb8c0','#ba6a3b','#141414'];
+    const r=card.getBoundingClientRect(), ox=r.left+r.width/2, oy=Math.max(120,r.top+160);
+    const P=[...Array(170)].map(()=>{ const a=Math.random()*Math.PI*2, v=4+Math.random()*9; return {x:ox,y:oy,vx:Math.cos(a)*v,vy:Math.sin(a)*v-5,w:6+Math.random()*7,h:4+Math.random()*5,r:Math.random()*6,vr:(Math.random()-.5)*.4,c:cols[(Math.random()*cols.length)|0]}; });
+    let f=0; (function tick(){ f++; ctx.clearRect(0,0,innerWidth,innerHeight);
+      P.forEach(p=>{ p.vy+=.28; p.vx*=.992; p.x+=p.vx; p.y+=p.vy; p.r+=p.vr; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.r); ctx.fillStyle=p.c; ctx.globalAlpha=Math.max(0,1-f/170); ctx.fillRect(-p.w/2,-p.h/2,p.w,p.h); ctx.restore(); });
+      if(f<170) requestAnimationFrame(tick); else { ctx.clearRect(0,0,innerWidth,innerHeight); cv.style.display='none'; } })();
+  }
+
+  /* submit */
+  const btn=$('#sendBtn');
+  form.addEventListener('submit',async e=>{
+    e.preventDefault();
+    if(form.website_hp.value) return;
+    const g=Object.keys(fields).map(k=>check(k,true)); if(g.includes(false)){ const first=document.querySelector('.fld.bad'); if(first) first.scrollIntoView({behavior:'smooth',block:'center'}); return; }
+    const svc=$$('#svcChips .chip[aria-pressed="true"]').map(c=>c.dataset.svc.replace(/&amp;/g,'&'));
+    const bud=($('#budChips .chip[aria-checked="true"]')||{dataset:{}}).dataset.bud||'';
+    const audit=tg.getAttribute('aria-checked')==='true';
+    const data={name:fields.name.el.value.trim(),email:fields.email.el.value.trim(),company:$('#fCo').value.trim(),services:svc.join(', '),audit:audit?('Yes, '+($('#fUrl').value.trim()||'no link given')):'No',budget:bud,timeline:$('#fTime').value,message:msg.value.trim()};
+    btn.classList.add('busy'); btn.disabled=true;
+    const endpoint=form.dataset.endpoint; let delivered=false;
+    try{
+      if(endpoint){ const res=await fetch(endpoint,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)}); if(!res.ok) throw new Error('bad'); delivered=true; }
+      else { await new Promise(r=>setTimeout(r,1100)); }
+    }catch(err){ btn.classList.remove('busy'); btn.disabled=false; alert('Sorry, something went wrong sending your message. Please email hello@uxerblend.com directly.'); return; }
+    if(!delivered){
+      const body=['Name: '+data.name,'Email: '+data.email,data.company&&'Company/website: '+data.company,data.services&&'Needs: '+data.services,'Free audit: '+data.audit,data.budget&&'Budget: '+data.budget,data.timeline&&'Timeline: '+data.timeline,'','Project:',data.message].filter(x=>x!==''&&x!==false&&x!==undefined||x==='').join('\n');
+      location.href='mailto:hello@uxerblend.com?subject='+encodeURIComponent('New project enquiry from '+data.name)+'&body='+encodeURIComponent(body);
+      $('#okTitle').textContent='Almost there!'; $('#okText').textContent='Your email app should open now with your message ready to go. Just press send and it will land straight in our inbox.'; $('#okNote').textContent='Nothing opened? Email us directly at hello@uxerblend.com.';
+    } else {
+      $('#okTitle').textContent='Message sent!'; $('#okText').textContent='Thanks '+data.name.split(' ')[0]+', we have your message. We usually reply within a day.'; $('#okNote').textContent='Keep an eye on your inbox for our reply.';
+    }
+    card.classList.add('sent'); card.scrollIntoView({behavior:'smooth',block:'center'}); confetti();
+  });
+  $('#againBtn').addEventListener('click',()=>{ card.classList.remove('sent'); form.reset(); btn.classList.remove('busy'); btn.disabled=false; $$('.chip').forEach(c=>{c.setAttribute('aria-pressed','false');c.setAttribute('aria-checked','false');}); setAudit(false); cnt.textContent='0 / 1000'; $$('.fld.bad').forEach(f=>f.classList.remove('bad')); });
+
+  /* FAQ */
+  $$('#faq .fq').forEach(q=>q.querySelector('button').addEventListener('click',()=>{
+    const open=q.classList.contains('open');
+    $$('#faq .fq').forEach(x=>{x.classList.remove('open');x.querySelector('button').setAttribute('aria-expanded','false');});
+    if(!open){ q.classList.add('open'); q.querySelector('button').setAttribute('aria-expanded','true'); }
+  }));
+})();
+</script>
+</body>
+</html>

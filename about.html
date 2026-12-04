@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — UXerBlend®</title>
+<meta name="description" content="UXerBlend is an independent UI/UX design and web development studio. A small, senior team blending research, interfaces and code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+body{animation:pgIn .7s var(--ease) both}
+@keyframes pgIn{from{opacity:0}to{opacity:1}}
+.pg-hero{position:relative;padding:158px 0 70px;overflow:hidden}
+.pg-hero:before{content:"";position:absolute;width:900px;height:900px;right:-300px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(244,120,29,.16),rgba(12,110,116,.08) 55%,transparent 70%);filter:blur(30px);pointer-events:none}
+.ab-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.pg-hero h1{font-size:clamp(44px,5.6vw,80px);line-height:1.02;letter-spacing:-.06em;margin:0 0 26px;max-width:13ch}
+.pg-hero h1 em{font-style:normal;color:var(--orange)}
+.pg-hero .lede{font-size:18px;line-height:1.75;max-width:50ch;color:var(--ink-soft)}
+.pg-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.xart{position:relative;width:100%;max-width:580px;aspect-ratio:1;margin-inline:auto}
+.xart canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.xart-glow{position:absolute;inset:10%;border-radius:50%;background:conic-gradient(from 0deg,rgba(244,120,29,.45),rgba(12,110,116,.4),rgba(244,120,29,.45));filter:blur(60px);opacity:.55;animation:abSpin 20s linear infinite}
+@keyframes abSpin{to{transform:rotate(360deg)}}
+.xart-label{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);padding:11px 20px;border-radius:99px;background:rgba(20,20,20,.9);color:#fff;font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:opacity .35s}
+.xart-label.sw{opacity:0}
+/* marquee */
+.mq{background:#171817;padding:34px 0;overflow:hidden;position:relative;border-block:1px solid rgba(255,255,255,.06)}
+.mq-row{display:flex;white-space:nowrap;width:max-content;animation:mq 46s linear infinite}
+.mq-row.rev{animation-direction:reverse;animation-duration:58s;margin-top:6px}
+.mq-row span{font:700 clamp(40px,6.4vw,92px)/1.15 'Space Grotesk',sans-serif;letter-spacing:-.05em;padding-right:.5em;color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.32)}
+.mq-row span.f{color:var(--orange);-webkit-text-stroke:0}
+.mq-row span.t{color:#2fb8c0;-webkit-text-stroke:0}
+.mq-row i{font-style:normal;color:rgba(255,255,255,.25);padding-right:.5em;font:700 clamp(40px,6.4vw,92px)/1.15 'Space Grotesk',sans-serif}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* statement */
+.ab-state{padding:clamp(90px,10vw,150px) 0 40px}
+.ab-state p.big{font:600 clamp(28px,4vw,54px)/1.2 'Space Grotesk',sans-serif;letter-spacing:-.045em;max-width:22em}
+.ab-state p.big .w{color:rgba(20,20,20,.16);transition:color .35s}
+.ab-state p.big .w.on{color:var(--ink)}
+.ab-state p.big .w.on.o{color:var(--orange)}
+.diff{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px}
+.diff .d{padding:28px 26px;border-radius:20px;background:#fff;border:1px solid var(--line-strong)}
+.diff .d b{display:block;font:600 20px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.03em;margin:14px 0 8px}
+.diff .d p{font-size:15px;line-height:1.7}
+.diff .d svg{color:var(--orange)}.diff .d:nth-child(2) svg{color:var(--teal)}.diff .d:nth-child(3) svg{color:var(--terracotta)}
+/* orbit */
+.orbit-sec{background:#f3f0e9;position:relative;overflow:hidden}
+.orbit-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(30px,5vw,70px);align-items:center}
+.orbit-copy h2{font-size:clamp(34px,4.4vw,58px);letter-spacing:-.055em;line-height:1.05;margin:0 0 20px}
+.orbit-copy p{font-size:17px;line-height:1.75;max-width:46ch}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.legend span{display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:#fff;border:1px solid var(--line-strong);font:500 13px/1 'Space Grotesk',sans-serif}
+.legend i{width:9px;height:9px;border-radius:50%;background:var(--c)}
+.orbit-wrap{container-type:inline-size;width:100%;max-width:640px;margin-inline:auto}
+.orbit{position:relative;width:100%;aspect-ratio:1}
+.orbit:hover .ring,.orbit:hover .pill{animation-play-state:paused}
+.ring{position:absolute;left:50%;top:50%;border:1px dashed rgba(20,20,20,.22);border-radius:50%;animation:ringCw var(--T) linear infinite}
+.ring.r1{--R:21cqw;--T:38s;width:42cqw;height:42cqw;margin:-21cqw 0 0 -21cqw}
+.ring.r2{--R:32cqw;--T:56s;width:64cqw;height:64cqw;margin:-32cqw 0 0 -32cqw;animation-name:ringCcw}
+.ring.r3{--R:43cqw;--T:78s;width:86cqw;height:86cqw;margin:-43cqw 0 0 -43cqw}
+@keyframes ringCw{to{transform:rotate(360deg)}}
+@keyframes ringCcw{to{transform:rotate(-360deg)}}
+.nd{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--a)) translateX(var(--R))}
+.pill{position:absolute;left:0;top:0;white-space:nowrap;display:flex;align-items:center;gap:.55em;padding:.6em 1em;border-radius:99px;background:#fff;border:1px solid var(--line-strong);box-shadow:0 12px 28px -14px rgba(20,20,20,.4);font:600 max(10.5px,2.1cqw)/1 'Space Grotesk',sans-serif;transform:translate(-50%,-50%) rotate(calc(-1*var(--a)));animation:cnCw var(--T) linear infinite}
+.pill i{width:.62em;height:.62em;border-radius:50%;background:var(--c);display:block}
+.r2 .pill{animation-name:cnCcw}
+@keyframes cnCw{to{transform:translate(-50%,-50%) rotate(calc(-1*var(--a) - 360deg))}}
+@keyframes cnCcw{to{transform:translate(-50%,-50%) rotate(calc(-1*var(--a) + 360deg))}}
+.core{position:absolute;left:50%;top:50%;width:15cqw;height:15cqw;margin:-7.5cqw 0 0 -7.5cqw;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1.4cqw rgba(244,120,29,.12),0 0 0 3cqw rgba(12,110,116,.08),0 30px 60px -20px rgba(20,20,20,.35);animation:corePulse 4s ease-in-out infinite}
+.core svg{width:58%;height:58%}
+@keyframes corePulse{50%{transform:scale(1.07)}}
+/* values */
+.vals-head{max-width:720px;margin-bottom:46px}
+.vals-head h2{font-size:clamp(34px,4.6vw,60px);letter-spacing:-.055em;line-height:1.04;margin:0}
+.vals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.vc{position:relative;overflow:hidden;background:#fff;border:1px solid var(--line-strong);border-radius:22px;padding:30px 26px 28px;transition:transform .45s var(--ease),border-color .45s}
+.vc:hover{transform:translateY(-8px);border-color:rgba(244,120,29,.5)}
+.vc:before{content:"";position:absolute;inset:0;background:radial-gradient(280px circle at var(--mx,50%) var(--my,50%),rgba(244,120,29,.17),transparent 60%);opacity:0;transition:opacity .3s}
+.vc:hover:before{opacity:1}
+.vc>*{position:relative}
+.vc .ic{width:54px;height:54px;border-radius:16px;background:var(--paper-dim);display:grid;place-items:center;margin-bottom:34px;color:var(--c,var(--orange))}
+.vc .ic svg{width:28px;height:28px}
+.vc .ic path,.vc .ic circle{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s var(--ease) .3s}
+.vc.in-view .ic path,.vc.in-view .ic circle{stroke-dashoffset:0}
+.vc .n{position:absolute;right:22px;top:22px;font:500 12px/1 'JetBrains Mono',monospace;color:var(--ink-soft)}
+.vc h3{font:600 21px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.035em;margin:0 0 10px}
+.vc p{font-size:14.8px;line-height:1.7}
+@media(max-width:980px){.ab-grid,.orbit-grid{grid-template-columns:1fr}.vals{grid-template-columns:1fr 1fr}.diff{grid-template-columns:1fr}.pg-hero{padding-top:130px}.xart{max-width:460px}}
+@media(max-width:560px){.vals{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.mq-row,.ring,.pill,.core,.xart-glow{animation:none}.vc .ic path,.vc .ic circle{stroke-dashoffset:0}}
+
+</style>
+</head>
+<body>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<header id="siteHeader">
+  <nav class="wrap">
+    <a href="index.html" class="logo" aria-label="UXerBlend home">
+      <img class="logo-img" alt="UXerBlend logo">
+    </a>
+    <div class="nav-links-wrap" id="navLinksWrap">
+      <div class="nav-links">
+        <a href="index.html#audit">Audit</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#process">Process</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-cta">
+        <a href="contact.html" class="btn btn-primary">Start a project <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <section class="pg-hero">
+    <div class="wrap ab-grid">
+      <div>
+        <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>About UXerBlend</div>
+        <h1>Two disciplines. <em>One blended team.</em></h1>
+        <p class="lede">UXerBlend is an independent UI/UX design and web development studio. We turn complex ideas into clear, memorable digital experiences, and the same team ships the design and the code, so nothing gets lost in between.</p>
+        <div class="pg-ctas">
+          <a href="contact.html" class="btn btn-primary">Work with us <span class="btn-arrow">→</span></a>
+          <a href="index.html#services" class="btn btn-ghost">See what we do</a>
+        </div>
+      </div>
+      <div class="xart" aria-hidden="true">
+        <div class="xart-glow"></div>
+        <canvas id="xArt"></canvas>
+        <div class="xart-label" id="xLabel">Two disciplines</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="mq" aria-hidden="true">
+    <div class="mq-row"><span class="f">Research</span><i>×</i><span class="">Interfaces</span><i>×</i><span class="t">Code</span><i>×</i><span class="">Motion</span><i>×</i><span class="f">Systems</span><i>×</i><span class="">Strategy</span><i>×</i><span class="f">Research</span><i>×</i><span class="">Interfaces</span><i>×</i><span class="t">Code</span><i>×</i><span class="">Motion</span><i>×</i><span class="f">Systems</span><i>×</i><span class="">Strategy</span><i>×</i></div>
+    <div class="mq-row rev"><span class="t">Accessibility</span><i>×</i><span class="">Prototypes</span><i>×</i><span class="f">Web &amp; mobile</span><i>×</i><span class="">Meta ads</span><i>×</i><span class="t">Audits</span><i>×</i><span class="">Craft</span><i>×</i><span class="t">Accessibility</span><i>×</i><span class="">Prototypes</span><i>×</i><span class="f">Web &amp; mobile</span><i>×</i><span class="">Meta ads</span><i>×</i><span class="t">Audits</span><i>×</i><span class="">Craft</span><i>×</i></div>
+  </div>
+
+  <section class="ab-state">
+    <div class="wrap">
+      <div class="eyebrow mono reveal"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>Who we are</div>
+      <p class="big" id="bigText">We are a small studio that believes good design should feel effortless, and great code should be quietly reliable. We sit between research, interfaces and engineering, so what gets designed is exactly what gets built.</p>
+      <div class="diff">
+        <div class="d reveal"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><b>Small team, direct access</b><p>You work with the people actually designing and building your product, not a rotating cast of account managers.</p></div>
+        <div class="d reveal"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><b>Design and code, together</b><p>The same team ships the design and the front-end, so nothing gets lost in the handoff between them.</p></div>
+        <div class="d reveal"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><b>Built to last</b><p>Clean systems and code your own team can maintain and extend, long after our engagement ends.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section orbit-sec">
+    <div class="wrap orbit-grid">
+      <div class="orbit-copy reveal">
+        <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>What we blend</div>
+        <h2>Everything your product needs, <span class="hl-orange">in one orbit.</span></h2>
+        <p>Research, interface design, front-end engineering, systems and growth normally live in different teams. We keep them in the same one, so ideas move from sketch to shipped product without leaving the room.</p>
+        <div class="legend"><span style="--c:var(--orange)"><i></i>Design</span><span style="--c:var(--teal)"><i></i>Build</span><span style="--c:var(--terracotta)"><i></i>Strategy</span></div>
+      </div>
+      <div class="orbit-wrap reveal" aria-hidden="true">
+        <div class="orbit">
+          <div class="ring r1"><div class="nd" style="--a:0deg"><span class="pill" style="--c:var(--orange)"><i></i>Research</span></div><div class="nd" style="--a:120deg"><span class="pill" style="--c:var(--teal)"><i></i>UX</span></div><div class="nd" style="--a:240deg"><span class="pill" style="--c:var(--terracotta)"><i></i>UI</span></div></div>
+          <div class="ring r2"><div class="nd" style="--a:40deg"><span class="pill" style="--c:var(--teal)"><i></i>Front-end</span></div><div class="nd" style="--a:130deg"><span class="pill" style="--c:var(--orange)"><i></i>Design systems</span></div><div class="nd" style="--a:220deg"><span class="pill" style="--c:var(--terracotta)"><i></i>Motion</span></div><div class="nd" style="--a:310deg"><span class="pill" style="--c:var(--teal)"><i></i>Prototyping</span></div></div>
+          <div class="ring r3"><div class="nd" style="--a:20deg"><span class="pill" style="--c:var(--terracotta)"><i></i>Strategy</span></div><div class="nd" style="--a:110deg"><span class="pill" style="--c:var(--teal)"><i></i>Accessibility</span></div><div class="nd" style="--a:200deg"><span class="pill" style="--c:var(--orange)"><i></i>Meta ads</span></div><div class="nd" style="--a:290deg"><span class="pill" style="--c:var(--terracotta)"><i></i>Audits</span></div></div>
+          <div class="core"><svg viewBox="0 0 24 24"><path d="M4 4L20 20" stroke="#f4781d" stroke-width="3.4" stroke-linecap="round"/><path d="M20 4L4 20" stroke="#0c6e74" stroke-width="3.4" stroke-linecap="round"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="vals-head reveal">
+        <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>How we work</div>
+        <h2>Four things we <span class="hl-orange">never compromise on.</span></h2>
+      </div>
+      <div class="vals" id="vals"><div class="vc reveal" style="--c:var(--orange)"><span class="n">01</span><div class="ic"><svg viewBox="0 0 24 24"><path pathLength="1" d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></div><h3>Human first</h3><p>Every decision starts with the people using the product, what they need, where they get stuck and what makes them smile.</p></div><div class="vc reveal" style="--c:var(--teal)"><span class="n">02</span><div class="ic"><svg viewBox="0 0 24 24"><path pathLength="1" d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle pathLength="1" cx="12" cy="12" r="3"/></svg></div><h3>Clarity over cleverness</h3><p>We remove what does not need to be there, so your message, your product and your next step are obvious.</p></div><div class="vc reveal" style="--c:var(--terracotta)"><span class="n">03</span><div class="ic"><svg viewBox="0 0 24 24"><path pathLength="1" d="M4 20l4-1 11-11-3-3L5 16l-1 4z"/><path pathLength="1" d="M14 6l4 4"/></svg></div><h3>Craft in the details</h3><p>Spacing, motion, copy and states. The small things people feel without noticing are the things we sweat.</p></div><div class="vc reveal" style="--c:var(--amber)"><span class="n">04</span><div class="ic"><svg viewBox="0 0 24 24"><circle pathLength="1" cx="9" cy="12" r="6"/><circle pathLength="1" cx="15" cy="12" r="6"/></svg></div><h3>Honest collaboration</h3><p>Direct access, clear updates and straight answers. You see the work as it happens, not only at the end.</p></div></div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:20px">
+    <div class="cta-band reveal">
+      <h2>Let's blend your ideas into <span class="hl-orange">something real.</span></h2>
+      <p>Tell us what you're building. We usually reply within a day.</p>
+      <div class="hero-ctas">
+        <a href="contact.html" class="btn btn-primary">Start a project <span class="btn-arrow">→</span></a>
+        <a href="index.html#audit" class="btn btn-ghost">Get a free web audit</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a href="index.html" class="logo" aria-label="UXerBlend home">
+          <img class="logo-img footer-logo-img" alt="UXerBlend logo">
+        </a>
+        <p style="max-width:34ch; margin-top:16px; font-size:14.5px;">A UI/UX design and web development studio, blending research, interfaces and code into products people enjoy.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Studio</h4>
+          <a href="about.html">About us</a>
+          <a href="index.html#audit">Audit</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#process">Process</a>
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#pricing">Pricing</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="contact.html">Contact us</a>
+          <a href="mailto:hello@uxerblend.com">hello@uxerblend.com</a>
+          <a href="contact.html">Start a project</a>
+        </div>
+        <div class="footer-col">
+          <h4>Elsewhere</h4>
+          <a href="#">Dribbble</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> UXerBlend. All rights reserved.</span>
+      <span class="mono">Design × Development</span>
+    </div>
+  </div>
+</footer>
+
+<script src="site.js"></script>
+<script>
+/* ---------- Hero: particles swirl, then blend into the X mark ---------- */
+(function(){
+  const cv=document.getElementById('xArt'); if(!cv||!cv.getContext) return;
+  const ctx=cv.getContext('2d'), label=document.getElementById('xLabel');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const N=1100, TAU=Math.PI*2, CYC=13;
+  const COL=[[244,120,29],[12,110,116],[243,146,31]];
+  const P=[]; for(let i=0;i<N;i++){
+    const k=i%2, t=(Math.random()*2-1), off=(Math.random()+Math.random()+Math.random()-1.5)*.1;
+    const s=k?-1:1, tx=t*.8*s+(k?1:-1)*off*.7071, ty=t*.8+off*.7071;
+    P.push({k, tx, ty, a0:Math.random()*TAU, r:.22+Math.pow(Math.random(),.8)*.74,
+      sp:(k?-1:1)*(.3+Math.random()*.35), tilt:k?-.7:.7, sz:.7+Math.random()*1.5, rn:Math.random(), c:(Math.random()<.07)?2:k});
+  }
+  let W=0,H=0,dpr=1,px=-999,py=-999,mx=0,my=0,tmx=0,tmy=0;
+  function size(){ const r=cv.getBoundingClientRect(); W=r.width; H=r.height; dpr=Math.min(devicePixelRatio||1,2); cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0); if(reduce) frame(6.2); }
+  if('ResizeObserver' in window) new ResizeObserver(size).observe(cv); else addEventListener('resize',size);
+  addEventListener('pointermove',e=>{ const r=cv.getBoundingClientRect(); px=e.clientX-r.left; py=e.clientY-r.top; tmx=Math.max(-1,Math.min(1,(e.clientX-(r.left+r.width/2))/innerWidth*2)); tmy=Math.max(-1,Math.min(1,(e.clientY-(r.top+r.height/2))/innerHeight*2)); },{passive:true});
+  const sm=(a,b,x)=>{ x=Math.max(0,Math.min(1,(x-a)/(b-a))); return x*x*(3-2*x); };
+  let lastLab='';
+  function frame(t){
+    const p=t%CYC, w=sm(3,5.2,p)*(1-sm(10,11.6,p));
+    const lab=w>.5?'One blended team':'Two disciplines';
+    if(lab!==lastLab&&label){ lastLab=lab; label.classList.add('sw'); setTimeout(()=>{label.textContent=lab;label.classList.remove('sw');},180); }
+    mx+=(tmx-mx)*.05; my+=(tmy-my)*.05;
+    const S=Math.min(W,H)*.5, cx=W/2, cy=H/2, ex=1+(1-w)*0; 
+    ctx.clearRect(0,0,W,H);
+    const buckets=[[],[],[],[],[],[],[],[],[]];
+    for(let i=0;i<N;i++){
+      const q=P[i], a=q.a0+q.sp*t*(1+ (1-w)*0.4);
+      let x=Math.cos(a)*q.r, y=Math.sin(a)*q.r*.5; const ct=Math.cos(q.tilt), st=Math.sin(q.tilt);
+      const sx=x*ct-y*st, sy=x*st+y*ct, z=Math.sin(a);
+      const wob=Math.sin(t*1.6+q.rn*TAU)*.012*w;
+      let X=sx+(q.tx-sx)*w+wob, Y=sy+(q.ty-sy)*w+wob;
+      let sxp=cx+X*S+mx*10*(z+(1-w)), syp=cy+Y*S+my*10*(z+(1-w));
+      const dx=sxp-px, dy=syp-py, d2=dx*dx+dy*dy, R=W*.15;
+      if(d2<R*R){ const d=Math.sqrt(d2)||1, k=Math.pow(1-d/R,2)*W*.09; sxp+=dx/d*k; syp+=dy/d*k; }
+      const depth=(z+1)/2, tw=w>.6?(.75+.25*Math.sin(t*3+q.rn*40)):1;
+      const rad=(q.sz*(.8+depth*.9))*(W/560)*1.35*(1+w*.15);
+      const ab=Math.min(2,Math.floor((w>.5?.6+depth*.4:depth)*tw*3));
+      buckets[q.c*3+ab].push(sxp,syp,rad);
+    }
+    for(let b=0;b<9;b++){ const c=COL[(b/3)|0], al=.35+(b%3)*.28, arr=buckets[b];
+      ctx.fillStyle='rgba('+c[0]+','+c[1]+','+c[2]+','+al+')'; ctx.beginPath();
+      for(let i=0;i<arr.length;i+=3){ ctx.moveTo(arr[i]+arr[i+2],arr[i+1]); ctx.arc(arr[i],arr[i+1],arr[i+2],0,TAU); }
+      ctx.fill(); }
+  }
+  let run=false,vis=true,raf=0,t0=performance.now()/1000,off=0;
+  function loop(n){ if(!run){raf=0;return;} frame(n/1000-t0+off); raf=requestAnimationFrame(loop); }
+  function start(){ if(!run&&vis&&!document.hidden&&!reduce){ run=true; t0=performance.now()/1000; raf=requestAnimationFrame(loop);} }
+  function stop(){ if(run){ off+=performance.now()/1000-t0; } run=false; cancelAnimationFrame(raf); raf=0; }
+  if('IntersectionObserver' in window) new IntersectionObserver(es=>{ vis=es[0].isIntersecting; vis?start():stop(); },{threshold:.05}).observe(cv);
+  document.addEventListener('visibilitychange',()=>document.hidden?stop():start());
+  size(); start();
+})();
+
+/* ---------- Statement: words light up as you scroll ---------- */
+(function(){
+  const el=document.getElementById('bigText'); if(!el) return;
+  const words=el.textContent.trim().split(/\s+/); el.textContent='';
+  const hi=new Set(['effortless,','reliable.','designed','built.']);
+  const spans=words.map(w=>{ const s=document.createElement('span'); s.className='w'+(hi.has(w)?' o':''); s.textContent=w+' '; el.appendChild(s); return s; });
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function upd(){
+    if(reduce){ spans.forEach(s=>s.classList.add('on')); return; }
+    const r=el.getBoundingClientRect(), vh=innerHeight;
+    const p=Math.max(0,Math.min(1,(vh*.85-r.top)/(r.height+vh*.35)));
+    const n=Math.round(p*spans.length*1.08);
+    spans.forEach((s,i)=>s.classList.toggle('on',i<n));
+  }
+  addEventListener('scroll',upd,{passive:true}); addEventListener('resize',upd); upd();
+})();
+
+/* ---------- Value cards: pointer spotlight ---------- */
+document.querySelectorAll('.vc').forEach(c=>{
+  c.addEventListener('pointermove',e=>{ const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px'); });
+});
+</script>
+</body>
+</html>
