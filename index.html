@@ -1940,21 +1940,6 @@ body{overflow-x:hidden}
   ]
 }
 </script>
-
-<style>
-/* ===== Projects: live project cards ===== */
-#projects .project-media{width:100%;aspect-ratio:auto}
-#projects .project-media img[src^="images/"]{object-position:top center}
-.live-badge{position:absolute;left:18px;top:18px;z-index:2;display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border-radius:99px;background:rgba(20,20,20,.86);color:#fff;font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.07em;text-transform:uppercase;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.live-badge i{width:7px;height:7px;border-radius:50%;background:#34d27a;display:block;animation:liveDot 1.8s infinite}
-@keyframes liveDot{0%{box-shadow:0 0 0 0 rgba(52,210,122,.7)}70%,100%{box-shadow:0 0 0 8px rgba(52,210,122,0)}}
-#projects .project-media{position:relative}
-.proj-link{display:inline-flex;align-items:center;gap:8px;margin-top:20px;padding:11px 18px;border-radius:99px;background:var(--ink);color:#fff;font:600 13.5px/1 'Space Grotesk',sans-serif;transition:background .3s,transform .3s}
-.proj-link span{transition:transform .3s}
-.proj-link:hover{background:var(--orange);transform:translateY(-2px)}
-.proj-link:hover span{transform:translate(3px,-3px)}
-@media(prefers-reduced-motion:reduce){.live-badge i{animation:none}}
-</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -2569,44 +2554,16 @@ body{overflow-x:hidden}
       <div class="section-head reveal">
         <div class="eyebrow mono">
           <svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>
-          Selected work &amp; concept explorations
+          Selected concept explorations
         </div>
         <h2>Ideas made tangible. <span class="hl-orange">Possibilities made visible.</span></h2>
-        <p>Explore our live projects and a few self-initiated concept explorations. Each one is a chance to rethink an experience, shape a brand and show what thoughtful design can make possible.</p>
+        <p>Explore a few self-initiated concept projects. Each one is a chance to rethink an experience, shape a brand and show what thoughtful design can make possible.</p>
       </div>
 
-      <div class="projects-carousel reveal" id="projectsCarousel" role="region" aria-roledescription="carousel" aria-label="Selected work and concept explorations">
+      <div class="projects-carousel reveal" id="projectsCarousel" role="region" aria-roledescription="carousel" aria-label="Selected concept explorations">
         <div class="projects-track" id="pTrack">
 
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 1 of 6">
-            <div class="project-media">
-              <span class="live-badge"><i></i>Live project</span>
-              <img src="images/project-uxerblend.webp" width="1530" height="883" alt="UXerBlend company website homepage with an animated particle sphere, headline and Free Web Audit button" loading="lazy">
-            </div>
-            <div class="project-content">
-              <span class="cat">Live project — Company Website</span>
-              <h3>UXerBlend Company Website</h3>
-              <p>The UXerBlend studio website: a bold, animated showcase of our UI/UX design and web development services, built to turn visitors into project enquiries.</p>
-              <div class="tags"><span>Company Website</span><span>Animated Interactions</span><span>Responsive Design</span><span>Lead Generation</span></div>
-              <a class="proj-link" href="https://uxerblend.com" target="_blank" rel="noopener">uxerblend.com <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 2 of 6">
-            <div class="project-media">
-              <span class="live-badge"><i></i>Live project</span>
-              <img src="images/project-ziaraco.webp" width="1600" height="803" alt="Ziaraco e-commerce website homepage for a women's clothing shop with a hero slider and WhatsApp ordering button" loading="lazy">
-            </div>
-            <div class="project-content">
-              <span class="cat">Live project — E-commerce Website</span>
-              <h3>Ziaraco Women's Clothing Store</h3>
-              <p>An e-commerce website for Ziaraco, a women's clothing shop: feminine frocks, playful mini dresses and skirts, with collections, easy ordering and islandwide delivery.</p>
-              <div class="tags"><span>E-commerce</span><span>Collections &amp; Shop</span><span>WhatsApp Ordering</span><span>Elegant UI</span></div>
-              <a class="proj-link" href="https://ziaraco.uxerblend.com" target="_blank" rel="noopener">ziaraco.uxerblend.com <span aria-hidden="true">↗</span></a>
-            </div>
-          </div>
-
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 3 of 6">
+          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 1 of 4">
             <div class="project-media">
               <img id="projImgBramble" alt="Bramble Kitchen &amp; Bar restaurant website concept, desktop homepage and mobile view" loading="lazy">
             </div>
@@ -2618,7 +2575,7 @@ body{overflow-x:hidden}
             </div>
           </div>
 
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 4 of 6">
+          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 2 of 4">
             <div class="project-media">
               <img id="projImgNestivo" alt="Nestivo property platform concept, desktop homepage and mobile view" loading="lazy">
             </div>
@@ -2630,7 +2587,7 @@ body{overflow-x:hidden}
             </div>
           </div>
 
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 5 of 6">
+          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 3 of 4">
             <div class="project-media">
               <img id="projImgVelora" alt="Velora Hotel and Resorts luxury hotel website concept, desktop homepage and mobile view" loading="lazy">
             </div>
@@ -2642,7 +2599,7 @@ body{overflow-x:hidden}
             </div>
           </div>
 
-          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 6 of 6">
+          <div class="project-card" role="group" aria-roledescription="slide" aria-label="Project 4 of 4">
             <div class="project-media">
               <img id="projImgFinora" alt="Finora finance dashboard concept, desktop dashboard and mobile view" loading="lazy">
             </div>
@@ -2665,8 +2622,6 @@ body{overflow-x:hidden}
             <button class="carousel-dot" aria-label="Go to project 2" aria-selected="false"></button>
             <button class="carousel-dot" aria-label="Go to project 3" aria-selected="false"></button>
             <button class="carousel-dot" aria-label="Go to project 4" aria-selected="false"></button>
-            <button class="carousel-dot" aria-label="Go to project 5" aria-selected="false"></button>
-            <button class="carousel-dot" aria-label="Go to project 6" aria-selected="false"></button>
           </div>
           <button class="carousel-arrow" id="pNext" aria-label="Next project">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M9 5L16 12L9 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
