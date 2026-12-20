@@ -980,17 +980,17 @@ body{overflow-x:hidden}
 #projects .carousel-arrow{width:48px;height:48px;border-radius:50%;background:#fff;border:1px solid var(--line-strong)}
 
 /* Approach: clean three-column editorial tiles */
-#projects+section{padding-top:var(--section-space)!important;background:#fff}
-#projects+section .divider{display:none}
-#projects+section .section-head{max-width:760px}
-#projects+section .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-#projects+section .approach-item{padding:34px 30px 38px;border-radius:22px;background:#f4f2ed;border:1px solid transparent;min-height:250px;transition:transform .45s,border-color .45s,background .45s}
-#projects+section .approach-item:nth-child(2){background:#18201e;color:white}
-#projects+section .approach-item:nth-child(2) p{color:rgba(255,255,255,.62)}
-#projects+section .approach-item:hover{transform:translateY(-8px);border-color:var(--orange)}
-#projects+section .approach-item .x-mark{color:var(--orange);margin-bottom:36px}
-#projects+section .approach-item h3{font-size:21px;letter-spacing:-.035em;margin-bottom:12px}
-#projects+section .approach-item p{font-size:14px;line-height:1.75}
+#approach{padding-top:var(--section-space)!important;background:#fff}
+#approach .divider{display:none}
+#approach .section-head{max-width:760px}
+#approach .approach-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+#approach .approach-item{padding:34px 30px 38px;border-radius:22px;background:#f4f2ed;border:1px solid transparent;min-height:250px;transition:transform .45s,border-color .45s,background .45s}
+#approach .approach-item:nth-child(2){background:#18201e;color:white}
+#approach .approach-item:nth-child(2) p{color:rgba(255,255,255,.62)}
+#approach .approach-item:hover{transform:translateY(-8px);border-color:var(--orange)}
+#approach .approach-item .x-mark{color:var(--orange);margin-bottom:36px}
+#approach .approach-item h3{font-size:21px;letter-spacing:-.035em;margin-bottom:12px}
+#approach .approach-item p{font-size:14px;line-height:1.75}
 
 /* Pricing: clear plan cards with strong featured tier */
 #pricing{background:#f1efe9;overflow:hidden}
@@ -1027,13 +1027,13 @@ body{overflow-x:hidden}
 
 /* Motion: reveal, stagger and ambient accents */
 .reveal{transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
-#services .service-card,#compare .compare-card,#process .step,#projects .project-card,#projects+section .approach-item,#pricing .price-card{animation:riseIn .8s both;animation-timeline:view();animation-range:entry 0% entry 28%}
+#services .service-card,#compare .compare-card,#process .step,#projects .project-card,#approach .approach-item,#pricing .price-card{animation:riseIn .8s both;animation-timeline:view();animation-range:entry 0% entry 28%}
 @keyframes riseIn{from{opacity:.35;translate:0 34px}to{opacity:1;translate:0 0}}
 @keyframes softFloat{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-12px) rotate(1deg)}}
 .hero-visual{animation:softFloat 8s ease-in-out infinite}
-@media(prefers-reduced-motion:reduce){.hero-visual{animation:none}#services .service-card,#compare .compare-card,#process .step,#projects .project-card,#projects+section .approach-item,#pricing .price-card{animation:none}}
+@media(prefers-reduced-motion:reduce){.hero-visual{animation:none}#services .service-card,#compare .compare-card,#process .step,#projects .project-card,#approach .approach-item,#pricing .price-card{animation:none}}
 @media(max-width:900px){#services .services-grid{grid-template-columns:1fr 1fr}#services .service-card:first-child{grid-row:auto;grid-column:1/-1;min-height:280px}#process .steps{grid-template-columns:repeat(2,1fr);row-gap:38px}#process .steps-line{display:none}#process .step .dot{top:-9px;left:auto;right:22px}#pricing .pricing-grid{grid-template-columns:1fr 1fr}#pricing .price-card.featured{transform:none}#pricing .price-card.featured:hover{transform:translateY(-8px)}}
-@media(max-width:650px){.section{padding:82px 0}#compare .compare-head{display:block}#compare .compare-note{margin-top:22px}#compare .compare-grid{grid-template-columns:1fr}#compare .compare-card{min-height:0}#services .services-grid{grid-template-columns:1fr}#services .service-card:first-child{grid-column:auto;padding:30px;min-height:0}#services .service-card{min-height:0;padding:28px}#services .service-card .num{margin-bottom:28px}#process .steps{grid-template-columns:1fr;gap:14px;padding-top:0}#process .step{min-height:0;padding:26px}#process .step h3{margin:20px 0 10px}#process .step .dot{top:28px;right:24px}#projects .project-card{width:88vw;flex-basis:88vw}#projects .project-media{height:250px}#projects .project-content{display:block;padding:24px}#projects+section .approach-grid{grid-template-columns:1fr}#projects+section .approach-item{min-height:0;padding:28px}#projects+section .approach-item .x-mark{margin-bottom:22px}#pricing .pricing-grid{grid-template-columns:1fr}#pricing .price-card{padding:30px}#contact{padding:35px 16px 70px!important}#contact .cta-band{border-radius:25px;padding:60px 22px}#contact .cta-band .hero-ctas{flex-direction:column;align-items:stretch}#contact .cta-band .btn{justify-content:center}.section-head{margin-bottom:38px}.section-head>p{font-size:15px}}
+@media(max-width:650px){.section{padding:82px 0}#compare .compare-head{display:block}#compare .compare-note{margin-top:22px}#compare .compare-grid{grid-template-columns:1fr}#compare .compare-card{min-height:0}#services .services-grid{grid-template-columns:1fr}#services .service-card:first-child{grid-column:auto;padding:30px;min-height:0}#services .service-card{min-height:0;padding:28px}#services .service-card .num{margin-bottom:28px}#process .steps{grid-template-columns:1fr;gap:14px;padding-top:0}#process .step{min-height:0;padding:26px}#process .step h3{margin:20px 0 10px}#process .step .dot{top:28px;right:24px}#projects .project-card{width:88vw;flex-basis:88vw}#projects .project-media{height:250px}#projects .project-content{display:block;padding:24px}#approach .approach-grid{grid-template-columns:1fr}#approach .approach-item{min-height:0;padding:28px}#approach .approach-item .x-mark{margin-bottom:22px}#pricing .pricing-grid{grid-template-columns:1fr}#pricing .price-card{padding:30px}#contact{padding:35px 16px 70px!important}#contact .cta-band{border-radius:25px;padding:60px 22px}#contact .cta-band .hero-ctas{flex-direction:column;align-items:stretch}#contact .cta-band .btn{justify-content:center}.section-head{margin-bottom:38px}.section-head>p{font-size:15px}}
 
 
 /* UXerBlend refinement: fill the UI/UX service card with a crafted interface illustration */
@@ -1910,6 +1910,51 @@ body{overflow-x:hidden}
               "minPrice": "100",
               "priceCurrency": "USD"
             }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "UX/UI Design Monthly Plan",
+              "description": "Ongoing UI/UX design for web and mobile apps, including wireframes, prototypes and design system upkeep."
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "200",
+              "priceCurrency": "USD",
+              "unitText": "month",
+              "name": "Starting price per month"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Web Design & Updates Monthly Plan",
+              "description": "Website design and ongoing updates, with speed, SEO and accessibility upkeep."
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "250",
+              "priceCurrency": "USD",
+              "unitText": "month",
+              "name": "Starting price per month"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Digital Marketing Monthly Plan",
+              "description": "Social media marketing and Meta ad campaign setup, audience targeting, creatives and monthly reports."
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "300",
+              "priceCurrency": "USD",
+              "unitText": "month",
+              "name": "Starting price per month"
+            }
           }
         ]
       }
@@ -1940,6 +1985,240 @@ body{overflow-x:hidden}
   ]
 }
 </script>
+<style>
+/* ===== Results: wins and lessons ===== */
+@property --rsAng{syntax:'<angle>';inherits:false;initial-value:0deg}
+.rs-sec{position:relative;overflow:hidden;background:#131414;color:#fff;padding:clamp(90px,10vw,140px) 0}
+.rs-sec:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 78%);mask-image:radial-gradient(ellipse at 50% 30%,#000 25%,transparent 78%);animation:rsGrid 40s linear infinite}
+@keyframes rsGrid{to{background-position:48px 48px,48px 48px}}
+.rs-sec .wrap{position:relative}
+.rs-sec .eyebrow{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.16);color:rgba(255,255,255,.82)}
+.rs-sec h2{color:#fff;font-size:clamp(38px,5.4vw,76px);letter-spacing:-.06em;line-height:1.02;margin:0 0 20px}
+.rs-sec h2 mark{background:var(--orange);color:#141414;padding:.02em .2em .06em;border-radius:.2em;position:relative;overflow:hidden;display:inline-block}
+.rs-sec h2 mark:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-130%);animation:rsShine 4.5s ease-in-out infinite}
+@keyframes rsShine{0%,55%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
+.rs-lede{font-size:18px;line-height:1.75;max-width:52ch;color:rgba(255,255,255,.66);margin:0}
+.rs-dash{--glowA:.35;--glowB:0;position:relative;display:grid;grid-template-columns:minmax(250px,.34fr) minmax(0,1fr);gap:clamp(16px,2.4vw,30px);margin-top:54px;padding:clamp(16px,2.2vw,26px);border-radius:32px;background:linear-gradient(160deg,#1a1b1d,#131416);box-shadow:0 60px 120px -50px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.07) inset;isolation:isolate;overflow:hidden}
+.rs-dash:after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--rsAng),transparent 0 55%,var(--orange) 72%,#2fb8c0 88%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);animation:rsAng 7s linear infinite;pointer-events:none;z-index:3}
+@keyframes rsAng{to{--rsAng:360deg}}
+.rs-glow{position:absolute;inset:0;z-index:-1;pointer-events:none}
+.rs-glow i{position:absolute;width:70%;aspect-ratio:1;right:-18%;top:-30%;border-radius:50%;filter:blur(70px);transition:opacity 1s}
+.rs-glow .o{background:radial-gradient(circle,rgba(244,120,29,.55),transparent 65%);opacity:var(--glowA)}
+.rs-glow .t{background:radial-gradient(circle,rgba(47,184,192,.5),transparent 65%);opacity:var(--glowB)}
+.rs-dash[data-type="seo"]{--glowA:0;--glowB:.4}
+.rs-spark{position:absolute;z-index:-1;width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5);animation:rsDrift var(--d,14s) ease-in-out infinite;animation-delay:var(--dl,0s);opacity:0}
+@keyframes rsDrift{0%{opacity:0;transform:translateY(20px)}20%,70%{opacity:.8}100%{opacity:0;transform:translateY(-120px) translateX(30px)}}
+/* list */
+.rs-list{display:grid;gap:10px;align-content:start}
+.rs-tab{position:relative;display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:15px 16px;border-radius:16px;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.09);color:#fff;cursor:pointer;overflow:hidden;transition:background .35s,border-color .35s,transform .35s var(--ease)}
+.rs-tab:hover{background:rgba(255,255,255,.07);transform:translateX(4px)}
+.rs-tab .dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;background:var(--c);box-shadow:0 0 0 0 var(--c);transition:box-shadow .4s}
+.rs-tab[data-type="meta"]{--c:#f3a56a}.rs-tab[data-type="seo"]{--c:#4fd1d8}
+.rs-tab b{display:block;font:600 15px/1.2 'Space Grotesk',sans-serif;letter-spacing:-.02em}
+.rs-tab small{display:block;margin-top:5px;font:500 12.5px/1.2 'Inter',sans-serif;color:rgba(255,255,255,.5)}
+.rs-tab.active{background:linear-gradient(135deg,rgba(244,120,29,.2),rgba(244,120,29,.06));border-color:rgba(244,120,29,.7);box-shadow:0 14px 40px -18px rgba(244,120,29,.7)}
+.rs-tab[data-type="seo"].active{background:linear-gradient(135deg,rgba(47,184,192,.22),rgba(47,184,192,.06));border-color:rgba(47,184,192,.75);box-shadow:0 14px 40px -18px rgba(47,184,192,.7)}
+.rs-tab.active .dot{box-shadow:0 0 0 5px color-mix(in srgb,var(--c) 28%,transparent)}
+.rs-tab .bar{position:absolute;left:0;bottom:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:var(--c)}
+.rs-tab.active .bar{animation:rsBar 7s linear forwards}
+@keyframes rsBar{to{transform:scaleX(1)}}
+.rs-dash:hover .rs-tab.active .bar,.rs-sec.off .rs-tab.active .bar{animation-play-state:paused}
+/* panel */
+.rs-stage{position:relative;min-width:0;min-height:440px;display:grid}
+.rs-panel{display:none;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);gap:clamp(18px,3vw,40px);align-items:center;padding:clamp(6px,1.4vw,18px)}
+.rs-panel.active{display:grid}
+.rs-panel .stg{opacity:0;animation:rsUp .8s var(--ease) forwards;animation-delay:calc(var(--n,0)*.09s + .05s)}
+@keyframes rsUp{from{opacity:0;transform:translateY(18px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.rs-chips{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.rs-tag{font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.75)}
+.rs-pill{padding:8px 13px;border-radius:99px;font:700 11px/1 'Space Grotesk',sans-serif;letter-spacing:.07em;text-transform:uppercase}
+.rs-pill.prog{background:#2fb8c0;color:#06292b}
+.rs-pill.cost{background:rgba(244,120,29,.18);color:#ffb27a;border:1px solid rgba(244,120,29,.5)}
+.rs-panel h3{font:700 clamp(20px,2.1vw,27px)/1.15 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:0 0 4px;color:#fff}
+.rs-big{display:block;font:700 clamp(68px,8.6vw,128px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.07em;background:linear-gradient(180deg,#fff 30%,#f8d9b8);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;margin:6px 0 4px;filter:drop-shadow(0 8px 30px rgba(244,120,29,.28))}
+.rs-panel[data-type="seo"] .rs-big{filter:drop-shadow(0 8px 30px rgba(47,184,192,.3))}
+.rs-cap{color:rgba(255,255,255,.62);font-size:15px;margin-bottom:14px}
+.rs-hl{font:600 16px/1.4 'Space Grotesk',sans-serif;color:#ffb27a;margin-bottom:8px;letter-spacing:-.01em}
+.rs-panel[data-type="seo"] .rs-hl{color:#6fe0e6}
+.rs-txt{font-size:14.5px;line-height:1.7;color:rgba(255,255,255,.66);max-width:44ch;margin:0 0 18px}
+.rs-tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:380px}
+.rs-tile{padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08);transition:transform .35s var(--ease),border-color .35s}
+.rs-tile:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.22)}
+.rs-tile b{display:block;font:700 22px/1 'Space Grotesk',sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.rs-tile small{display:block;margin-top:7px;font:500 12px/1.2 'Inter',sans-serif;color:rgba(255,255,255,.5)}
+/* visual */
+.rs-vis{position:relative;display:grid;place-items:center;min-height:320px;perspective:1100px}
+.rs-orbit{position:absolute;width:92%;aspect-ratio:1;right:-30%;bottom:-38%;border-radius:50%;border:1.5px dashed rgba(255,255,255,.18);animation:rsSpin 60s linear infinite}
+.rs-orbit:before{content:"";position:absolute;left:50%;top:-5px;width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 16px var(--c)}
+.rs-panel[data-type="meta"] .rs-orbit{--c:var(--orange)}.rs-panel[data-type="seo"] .rs-orbit{--c:#2fb8c0}
+@keyframes rsSpin{to{transform:rotate(360deg)}}
+.rs-tilt{position:relative;width:100%;transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out}
+.rs-frame{position:relative;border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.12);clip-path:inset(0 100% 0 0 round 16px);animation:rsWipe 1.1s .15s var(--ease) forwards,rsFloat 7s 1.3s ease-in-out infinite}
+@keyframes rsWipe{to{clip-path:inset(0 0 0 0 round 16px)}}
+@keyframes rsFloat{50%{transform:translateY(-10px)}}
+.rs-win{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#f1eff0;border-bottom:1px solid #e3e1e3}
+.rs-win b{width:11px;height:11px;border-radius:50%;display:block}
+.rs-win b:nth-child(1){background:#ff5f57}.rs-win b:nth-child(2){background:#febc2e}.rs-win b:nth-child(3){background:#28c840}
+.rs-win span{margin-left:10px;font:500 11.5px/1 'Inter',sans-serif;color:#6b6b72}
+.rs-shot{position:relative;aspect-ratio:1.9/1;display:grid;place-items:center;background:#fff;overflow:hidden}
+.rs-shot img{width:100%;height:100%;object-fit:contain;display:block}
+.rs-shot:after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-130%);animation:rsScan 1.4s 1.1s ease-out forwards}
+@keyframes rsScan{to{transform:translateX(130%)}}
+.rs-badge{position:absolute;right:-3%;top:-6%;z-index:2;padding:12px 18px;border-radius:99px;background:linear-gradient(135deg,#ffe7cf,#ffd0a3);color:#2a1706;font:700 14px/1 'Space Grotesk',sans-serif;letter-spacing:-.02em;box-shadow:0 16px 36px -12px rgba(0,0,0,.7);border:2px solid rgba(255,255,255,.5);transform:translateZ(60px) scale(0);animation:rsPop .7s 1.2s cubic-bezier(.3,1.6,.5,1) forwards}
+.rs-panel[data-type="seo"] .rs-badge{background:linear-gradient(135deg,#d3f7f9,#8fe6ea);color:#04282b}
+@keyframes rsPop{to{transform:translateZ(60px) scale(1)}}
+/* lessons */
+.rs-learn{margin-top:clamp(60px,7vw,90px)}
+.rs-label{font:600 12px/1 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#ffb27a;margin-bottom:22px}
+.rs-lessons{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.rs-lesson{border-left:2px solid var(--orange);padding:2px 0 2px 20px;transition:border-color .4s,transform .4s var(--ease)}
+.rs-lesson:hover{transform:translateY(-4px);border-color:#2fb8c0}
+.rs-lesson h4{font:700 19px/1.25 'Space Grotesk',sans-serif;letter-spacing:-.035em;margin:0 0 10px;color:#fff}
+.rs-lesson p{font-size:14.8px;line-height:1.75;color:rgba(255,255,255,.62)}
+.rs-cost{display:grid;grid-template-columns:.78fr 1.22fr;gap:clamp(24px,5vw,70px);align-items:center;margin-top:clamp(40px,5vw,64px);padding:clamp(24px,3vw,40px);border-radius:26px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1)}
+.rs-x{font:700 clamp(54px,7vw,100px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.07em;background:linear-gradient(135deg,var(--orange),#ffc58f);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rs-xcap{margin-top:12px;color:rgba(255,255,255,.66);font-size:15.5px;line-height:1.6;max-width:30ch}
+.rs-rows{display:grid;gap:15px}
+.rs-row{display:grid;grid-template-columns:150px 1fr 60px;gap:14px;align-items:center;font:500 13.5px/1.2 'Inter',sans-serif;color:rgba(255,255,255,.75)}
+.rs-row .tr{height:10px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.rs-row .tr i{display:block;height:100%;width:var(--w);min-width:6px;border-radius:99px;background:linear-gradient(90deg,#2fb8c0,#79e2e7);transform:scaleX(0);transform-origin:left;transition:transform 1.4s var(--ease);transition-delay:var(--dl,0s)}
+.rs-row.hi .tr i{background:linear-gradient(90deg,var(--orange),#ffc58f)}
+.rs-row b{font:700 15px/1 'Space Grotesk',sans-serif;color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+.rs-cost.in .rs-row .tr i{transform:scaleX(1)}
+.rs-foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:36px;color:rgba(255,255,255,.45);font-size:12.5px}
+@media(max-width:980px){
+  .rs-dash{grid-template-columns:1fr}
+  .rs-list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;scrollbar-width:none}
+  .rs-list::-webkit-scrollbar{display:none}
+  .rs-tab{flex:0 0 auto;width:auto;min-width:200px;scroll-snap-align:start}
+  .rs-tab:hover{transform:none}
+  .rs-panel{grid-template-columns:1fr}
+  .rs-stage{min-height:0}
+  .rs-lessons{grid-template-columns:1fr}
+  .rs-cost{grid-template-columns:1fr}
+}
+@media(max-width:560px){.rs-row{grid-template-columns:104px 1fr 48px;gap:10px;font-size:12.5px}.rs-tiles{max-width:none}.rs-badge{right:0}}
+@media(prefers-reduced-motion:reduce){.rs-sec:before,.rs-sec h2 mark:after,.rs-dash:after,.rs-spark,.rs-orbit,.rs-shot:after{animation:none}.rs-panel .stg{animation:none;opacity:1}.rs-frame{animation:none;clip-path:none}.rs-badge{animation:none;transform:translateZ(60px) scale(1)}.rs-tab.active .bar{animation:none;transform:scaleX(1)}.rs-tilt{transition:none}.rs-row .tr i{transition:none;transform:scaleX(1)}}
+</style>
+<style>
+/* ===== Monthly plans: triggers ===== */
+.plans-pill{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:20px;padding:10px 18px 10px 12px;border:0;border-radius:99px;background:#fff;color:var(--ink);font:600 14px/1 'Space Grotesk',sans-serif;cursor:pointer;box-shadow:0 14px 30px -16px rgba(20,20,20,.35);isolation:isolate;transition:transform .35s var(--ease),box-shadow .35s}
+.plans-pill:before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;z-index:-1;background:conic-gradient(from var(--plAng,0deg),var(--orange),var(--teal),var(--orange));animation:plSpin 4s linear infinite}
+.plans-pill:after{content:"";position:absolute;inset:0;border-radius:inherit;background:#fff;z-index:-1}
+@property --plAng{syntax:'<angle>';inherits:false;initial-value:0deg}
+@keyframes plSpin{to{--plAng:360deg}}
+.plans-pill:hover{transform:translateY(-3px);box-shadow:0 22px 40px -18px rgba(244,120,29,.55)}
+.plans-pill .nw{padding:5px 9px;border-radius:99px;background:var(--orange);color:#fff;font:700 10.5px/1 'JetBrains Mono',monospace;letter-spacing:.07em;text-transform:uppercase}
+.plans-pill b{color:var(--orange)}
+.plans-pill .ar{transition:transform .3s var(--ease)}.plans-pill:hover .ar{transform:translateX(4px)}
+.pm-banner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;margin:0 0 34px;padding:26px 30px;border-radius:24px;color:#fff;background:linear-gradient(120deg,#171817 0%,#1f2423 60%,#17302f 100%);overflow:hidden;box-shadow:0 30px 60px -34px rgba(20,20,20,.7)}
+.pm-banner:before{content:"";position:absolute;width:420px;aspect-ratio:1;right:-90px;top:-210px;border-radius:50%;background:radial-gradient(circle,rgba(244,120,29,.5),transparent 65%);filter:blur(10px);animation:plFloat 8s ease-in-out infinite}
+@keyframes plFloat{50%{transform:translate(-30px,20px)}}
+.pm-banner>*{position:relative}
+.pm-banner h3{font:700 clamp(22px,2.4vw,30px)/1.15 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:0 0 6px;color:#fff}
+.pm-banner p{color:rgba(255,255,255,.68);font-size:15px;max-width:46ch}
+.pm-chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.pm-chips span{padding:7px 12px;border-radius:99px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);font:600 12.5px/1 'Space Grotesk',sans-serif;animation:plBob 4.5s ease-in-out infinite}
+.pm-chips span:nth-child(2){animation-delay:-1.5s}.pm-chips span:nth-child(3){animation-delay:-3s}
+.pm-chips b{color:#ffb27a}
+@keyframes plBob{50%{transform:translateY(-4px)}}
+/* ===== Monthly plans: modal ===== */
+.pm{position:fixed;inset:0;z-index:1000;display:none;align-items:center;justify-content:center;padding:clamp(10px,3vw,32px)}
+.pm.open{display:flex}
+.pm-backdrop{position:absolute;inset:0;background:rgba(10,11,11,.62);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .45s}
+.pm.show .pm-backdrop{opacity:1}
+.pm-panel{position:relative;width:min(1120px,100%);max-height:calc(100vh - 28px);overflow:auto;border-radius:32px;background:linear-gradient(160deg,#1b1c1e,#121314);color:#fff;padding:clamp(24px,3.4vw,46px);box-shadow:0 80px 160px -50px rgba(0,0,0,.9),0 0 0 1px rgba(255,255,255,.09) inset;opacity:0;transform:translateY(40px) scale(.94);filter:blur(8px);transition:opacity .5s var(--ease),transform .6s var(--ease),filter .5s;outline:none;scrollbar-width:thin}
+.pm.show .pm-panel{opacity:1;transform:none;filter:none}
+.pm-panel:before{content:"";position:absolute;width:560px;aspect-ratio:1;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(244,120,29,.35),transparent 65%);pointer-events:none}
+.pm-panel:after{content:"";position:absolute;width:520px;aspect-ratio:1;left:-200px;bottom:-300px;border-radius:50%;background:radial-gradient(circle,rgba(47,184,192,.28),transparent 65%);pointer-events:none}
+.pm-panel>*{position:relative;z-index:1}
+.pm-close{position:absolute;right:18px;top:18px;z-index:5;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff;font-size:22px;line-height:1;cursor:pointer;transition:transform .35s var(--ease),background .3s}
+.pm-close:hover{background:var(--orange);transform:rotate(90deg)}
+.pm-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);font:500 11.5px/1 'JetBrains Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.85)}
+.pm-eyebrow i{width:7px;height:7px;border-radius:50%;background:#34d27a;animation:fgLive 1.8s infinite}
+.pm-head h2{font:700 clamp(30px,4.2vw,54px)/1.04 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin:18px 0 12px;color:#fff;max-width:18ch}
+.pm-head h2 em{font-style:normal;color:var(--orange)}
+.pm-head p{color:rgba(255,255,255,.64);font-size:16px;line-height:1.7;max-width:56ch}
+.pm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;perspective:1200px}
+.pm-card{--mx:50%;--my:0%;position:relative;display:flex;flex-direction:column;padding:26px 24px 24px;border-radius:24px;background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.11);overflow:hidden;opacity:0;transform:translateY(46px) rotateX(14deg);transition:opacity .7s var(--ease),transform .8s var(--ease),border-color .4s,background .4s}
+.pm.show .pm-card{opacity:1;transform:none;transition-delay:calc(.18s + var(--i)*.12s)}
+.pm.show .pm-card:hover{transform:translateY(-8px);transition-delay:0s;border-color:var(--c);background:rgba(255,255,255,.07)}
+.pm-card:before{content:"";position:absolute;inset:0;background:radial-gradient(300px circle at var(--mx) var(--my),color-mix(in srgb,var(--c) 28%,transparent),transparent 62%);opacity:0;transition:opacity .35s;pointer-events:none}
+.pm-card:hover:before{opacity:1}
+.pm-card:after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,transparent,var(--c),transparent);transform:scaleX(0);transition:transform .9s var(--ease) .5s}
+.pm.show .pm-card:after{transform:scaleX(1)}
+.pm-card>*{position:relative}
+.pm-ic{position:relative;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;color:var(--c);background:color-mix(in srgb,var(--c) 16%,transparent);margin-bottom:20px}
+.pm-ic svg{width:24px;height:24px}
+.pm-ic:before{content:"";position:absolute;inset:-7px;border-radius:50%;border:1.5px dashed color-mix(in srgb,var(--c) 70%,transparent);animation:rsSpin 14s linear infinite}
+@keyframes rsSpin{to{transform:rotate(360deg)}}
+.pm-card h3{font:700 22px/1.15 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:0 0 6px;color:#fff}
+.pm-for{font-size:13.5px;color:rgba(255,255,255,.55);margin-bottom:20px}
+.pm-from{font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.09em;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:8px}
+.pm-price{display:flex;align-items:baseline;gap:6px;margin-bottom:20px}
+.pm-price .pm-dollar{font:700 26px/1 'Space Grotesk',sans-serif;color:var(--c);align-self:flex-start;margin-top:8px}
+.pm-price .amt{font:700 clamp(52px,5vw,68px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.07em;font-variant-numeric:tabular-nums;background:linear-gradient(180deg,#fff 35%,color-mix(in srgb,var(--c) 40%,#fff));-webkit-background-clip:text;background-clip:text;color:transparent}
+.pm-price .per{font:500 14px/1 'Inter',sans-serif;color:rgba(255,255,255,.55)}
+.pm-feats{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px;flex:1}
+.pm-feats li{display:flex;gap:11px;align-items:flex-start;font-size:14.5px;line-height:1.45;color:rgba(255,255,255,.82);opacity:0;transform:translateX(-10px);transition:opacity .5s var(--ease),transform .5s var(--ease);transition-delay:calc(.55s + var(--i)*.12s + var(--k)*.07s)}
+.pm.show .pm-feats li{opacity:1;transform:none}
+.pm-feats svg{width:18px;height:18px;flex-shrink:0;margin-top:1px;color:var(--c)}
+.pm-cta{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 20px;border-radius:99px;background:var(--c);color:#fff;font:700 15px/1 'Space Grotesk',sans-serif;text-align:center;transition:transform .3s var(--ease),box-shadow .3s,filter .3s}
+.pm-cta:hover{transform:translateY(-3px);box-shadow:0 18px 34px -14px var(--c);filter:brightness(1.07)}
+.pm-cta span{transition:transform .3s var(--ease)}.pm-cta:hover span{transform:translateX(4px)}
+.pm-foot{display:flex;align-items:center;justify-content:space-between;gap:14px 24px;flex-wrap:wrap;margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,255,.1);color:rgba(255,255,255,.55);font-size:13px;line-height:1.6}
+.pm-foot a{color:#ffb27a;font-weight:600;border-bottom:1px solid rgba(255,178,122,.4)}
+.pm-foot a:hover{color:#fff}
+html.pm-lock{overflow:hidden}
+@media(max-width:900px){.pm-grid{grid-template-columns:1fr}.pm-panel{border-radius:26px}.pm-head h2{max-width:none;padding-right:44px}}
+@media(prefers-reduced-motion:reduce){.plans-pill:before,.pm-banner:before,.pm-chips span,.pm-ic:before,.pm-eyebrow i{animation:none}.pm-panel,.pm-card,.pm-feats li,.pm-backdrop{transition:none}}
+
+/* ===== Brands we work with ===== */
+.br-sec{position:relative;overflow:hidden;background:var(--paper)}
+.br-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:46px}
+.br-card{--mx:50%;--my:50%;position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:320px;padding:28px;border-radius:28px;overflow:hidden;isolation:isolate;border:1px solid rgba(20,20,20,.08);transition:transform .5s var(--ease),box-shadow .5s;transform-style:preserve-3d}
+.br-card:hover{transform:translateY(-10px);box-shadow:0 40px 70px -36px rgba(20,20,20,.5)}
+.br-card:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(340px circle at var(--mx) var(--my),rgba(255,255,255,.75),transparent 60%);opacity:0;transition:opacity .35s}
+.br-card:hover:before{opacity:1}
+.br-card .shape{position:absolute;z-index:-1;border-radius:50%;animation:brFloat 9s ease-in-out infinite}
+@keyframes brFloat{50%{transform:translate(-14px,18px) scale(1.06)}}
+.br-top{display:flex;align-items:center;justify-content:space-between;font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:rgba(20,20,20,.5)}
+.br-top .live{display:inline-flex;align-items:center;gap:7px}
+.br-top .live i{width:7px;height:7px;border-radius:50%;background:#34d27a;animation:fgLive 1.8s infinite}
+.br-mark{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .18em;margin:34px 0}
+.br-mark .l{display:inline-block;opacity:0;transform:translateY(28px) rotate(6deg);filter:blur(6px);transition:opacity .7s var(--ease),transform .8s var(--ease),filter .7s;transition-delay:calc(var(--i)*.05s + .15s)}
+.br-card.in-view .br-mark .l{opacity:1;transform:none;filter:none}
+.br-card:hover .br-mark .l{animation:brWave .9s var(--ease);animation-delay:calc(var(--i)*.03s)}
+@keyframes brWave{40%{transform:translateY(-8px)}}
+.br-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;color:rgba(20,20,20,.62)}
+.br-foot a{display:inline-flex;align-items:center;gap:6px;padding:9px 14px;border-radius:99px;background:rgba(20,20,20,.9);color:#fff;font:600 12.5px/1 'Space Grotesk',sans-serif;transition:background .3s,transform .3s}
+.br-foot a:hover{background:var(--orange);transform:translateY(-2px)}
+/* three wordmark styles */
+.br-1{background:linear-gradient(150deg,#f7f1ea,#ecdfd2)}
+.br-1 .shape.a{width:240px;aspect-ratio:1;right:-70px;bottom:-90px;background:radial-gradient(circle,rgba(176,106,100,.4),transparent 68%)}
+.br-1 .br-mark{font:600 clamp(34px,3.6vw,50px)/1 Georgia,'Times New Roman',serif;letter-spacing:.2em;color:#3a2d2a;gap:0}
+.br-1 .br-mark em{font-style:normal;color:#b06a64}
+.br-2{background:linear-gradient(150deg,#fff6e3,#f6dcae)}
+.br-2 .shape.a{width:260px;aspect-ratio:1;left:-90px;bottom:-110px;background:radial-gradient(circle,rgba(214,150,40,.42),transparent 68%)}
+.br-2 .br-mark{font:italic 600 clamp(36px,4vw,56px)/1 Georgia,'Times New Roman',serif;letter-spacing:-.01em;color:#6b2f0e}
+.br-2 .orn{display:block;width:100%;font:400 20px/1 Georgia,serif;color:#c58a2b;letter-spacing:.5em;margin-bottom:6px}
+.br-3{background:linear-gradient(150deg,#e3f5f4,#bfe6e6)}
+.br-3 .shape.a{width:260px;aspect-ratio:1;right:-90px;top:-80px;background:radial-gradient(circle,rgba(12,110,116,.35),transparent 68%)}
+.br-3 .br-mark{font:700 clamp(36px,4vw,56px)/.95 'Space Grotesk',sans-serif;letter-spacing:-.06em;color:#073e42;gap:0}
+.br-3 .sub{display:block;width:100%;margin-top:8px;font:600 13px/1 'JetBrains Mono',monospace;letter-spacing:.34em;text-transform:uppercase;color:#0c6e74}
+.br-3 .wave{width:100%;max-width:150px;margin-top:12px;color:#0c6e74}
+.br-3 .wave path{fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2s var(--ease) .6s}
+.br-card.in-view .wave path{stroke-dashoffset:0}
+.br-mq{margin-top:56px;overflow:hidden;border-block:1px solid var(--line-strong);padding:20px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.br-mq-row{display:flex;width:max-content;white-space:nowrap;animation:mq 34s linear infinite}
+.br-mq-row span{font:700 clamp(30px,4.6vw,60px)/1.1 'Space Grotesk',sans-serif;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.5px rgba(20,20,20,.28);padding-right:.5em}
+.br-mq-row span.f{color:var(--orange);-webkit-text-stroke:0}
+.br-mq-row i{font-style:normal;color:rgba(20,20,20,.28);padding-right:.5em;font:700 clamp(30px,4.6vw,60px)/1.1 'Space Grotesk',sans-serif}
+@keyframes mq{to{transform:translateX(-50%)}}
+.br-note{margin-top:22px;font-size:13px;color:var(--ink-soft)}
+@media(max-width:900px){.br-grid{grid-template-columns:1fr}.br-card{min-height:260px}}
+@media(prefers-reduced-motion:reduce){.br-card .shape,.br-mq-row,.br-top .live i{animation:none}.br-mark .l{transition:none;opacity:1;transform:none;filter:none}.br-3 .wave path{transition:none;stroke-dashoffset:0}}
+</style>
 </head>
 <body>
 <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
@@ -1986,6 +2265,7 @@ body{overflow-x:hidden}
           <a href="#contact" class="btn btn-primary">Start a project <span class="btn-arrow">→</span></a>
           <a href="#audit" class="btn btn-ghost">Free Web Audit</a>
         </div>
+        <button type="button" class="plans-pill reveal in-view" data-open-plans><span class="nw">New</span>Monthly plans from <b>$200/mo</b><span class="ar" aria-hidden="true">→</span></button>
         <div class="hero-meta reveal in-view">
           <div><strong>Design + build</strong><span>One team, start to finish</span></div>
           <div><strong>Web &amp; product</strong><span>Sites, dashboards, apps</span></div>
@@ -2631,8 +2911,146 @@ body{overflow-x:hidden}
     </div>
   </section>
 
+  <!-- ============ RESULTS: WINS AND LESSONS ============ -->
+  <section class="section rs-sec" id="results" aria-labelledby="rsTitle">
+    <div class="wrap">
+      <div class="reveal">
+        <div class="eyebrow mono"><svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>Proof, not promises</div>
+        <h2 id="rsTitle">Work we've done: <mark>wins</mark> and lessons.</h2>
+        <p class="rs-lede">Real dashboards from real campaigns, run on small budgets. Not every test wins, and that's the point: we test small, learn fast and scale what works.</p>
+      </div>
+
+      <div class="rs-dash reveal" id="rsDash" data-type="meta">
+        <div class="rs-glow" aria-hidden="true"><i class="o"></i><i class="t"></i></div>
+        <i class="rs-spark" style="left:45%;top:49%;--d:16s;--dl:-1s"></i><i class="rs-spark" style="left:13%;top:98%;--d:11s;--dl:-11s"></i><i class="rs-spark" style="left:78%;top:37%;--d:18s;--dl:-6s"></i><i class="rs-spark" style="left:8%;top:41%;--d:16s;--dl:-13s"></i><i class="rs-spark" style="left:12%;top:60%;--d:11s;--dl:-17s"></i><i class="rs-spark" style="left:58%;top:37%;--d:19s;--dl:-3s"></i><i class="rs-spark" style="left:32%;top:37%;--d:19s;--dl:-18s"></i><i class="rs-spark" style="left:54%;top:36%;--d:13s;--dl:-1s"></i><i class="rs-spark" style="left:75%;top:47%;--d:14s;--dl:-13s"></i><i class="rs-spark" style="left:22%;top:45%;--d:19s;--dl:-9s"></i><i class="rs-spark" style="left:75%;top:53%;--d:11s;--dl:-18s"></i><i class="rs-spark" style="left:77%;top:54%;--d:15s;--dl:-3s"></i><i class="rs-spark" style="left:74%;top:38%;--d:19s;--dl:-1s"></i><i class="rs-spark" style="left:83%;top:56%;--d:17s;--dl:-17s"></i><i class="rs-spark" style="left:58%;top:70%;--d:17s;--dl:-18s"></i><i class="rs-spark" style="left:62%;top:76%;--d:14s;--dl:-7s"></i><i class="rs-spark" style="left:27%;top:61%;--d:11s;--dl:-18s"></i><i class="rs-spark" style="left:42%;top:97%;--d:17s;--dl:-10s"></i>
+        <div class="rs-list" role="tablist" aria-label="Campaign results" aria-orientation="vertical">
+<button type="button" class="rs-tab active" role="tab" id="rs-t0" aria-controls="rs-p0" aria-selected="true" tabindex="0" data-type="meta" data-i="0"><i class="dot"></i><span><b>Reach campaign</b><small>31,737 people reached</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t1" aria-controls="rs-p1" aria-selected="false" tabindex="-1" data-type="meta" data-i="1"><i class="dot"></i><span><b>Page growth campaign</b><small>439 new follows or likes</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t2" aria-controls="rs-p2" aria-selected="false" tabindex="-1" data-type="meta" data-i="2"><i class="dot"></i><span><b>Traffic campaign</b><small>837 page visits</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t3" aria-controls="rs-p3" aria-selected="false" tabindex="-1" data-type="meta" data-i="3"><i class="dot"></i><span><b>USA engagement test</b><small>198 post engagements</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t4" aria-controls="rs-p4" aria-selected="false" tabindex="-1" data-type="meta" data-i="4"><i class="dot"></i><span><b>Messages, test A</b><small>8 conversations started</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t5" aria-controls="rs-p5" aria-selected="false" tabindex="-1" data-type="meta" data-i="5"><i class="dot"></i><span><b>Messages, test B</b><small>14 conversations started</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t6" aria-controls="rs-p6" aria-selected="false" tabindex="-1" data-type="seo" data-i="6"><i class="dot"></i><span><b>Website 1: blog and SEO</b><small>425 clicks, 2.22K impressions</small></span><span class="bar"></span></button>
+<button type="button" class="rs-tab" role="tab" id="rs-t7" aria-controls="rs-p7" aria-selected="false" tabindex="-1" data-type="seo" data-i="7"><i class="dot"></i><span><b>Website 2: blog and SEO</b><small>1.49K clicks, 12.5K impressions</small></span><span class="bar"></span></button>
+        </div>
+        <div class="rs-stage" aria-live="polite">
+<div class="rs-panel active" role="tabpanel" id="rs-p0" aria-labelledby="rs-t0" aria-hidden="false" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Reach</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">Reach campaign</h3>
+    <span class="rs-big stg" style="--n:2">31,737</span>
+    <div class="rs-cap stg" style="--n:3">people reached</div>
+    <div class="rs-hl stg" style="--n:4">Wide reach on a tiny budget</div>
+    <p class="rs-txt stg" style="--n:5">One reach campaign put the brand in front of 31,737 people for just $4.94 in total.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>31,737</b><small>Reach</small></div><div class="rs-tile stg" style="--n:7"><b>$0.16</b><small>Cost per result</small></div><div class="rs-tile stg" style="--n:8"><b>$4.94</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>Reach</b><small>Objective</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-reach.webp" width="1232" height="461" alt="Meta Ads Manager performance overview showing reach of 31,737, cost per result of $0.16 and $4.94 spent" decoding="async"></div></div><span class="rs-badge">$4.94 spent</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p1" aria-labelledby="rs-t1" aria-hidden="true" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Page growth</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">Page growth campaign</h3>
+    <span class="rs-big stg" style="--n:2">439</span>
+    <div class="rs-cap stg" style="--n:3">new follows or likes</div>
+    <div class="rs-hl stg" style="--n:4">Audience growth at two cents a follow</div>
+    <p class="rs-txt stg" style="--n:5">A page growth campaign added 439 follows or likes at $0.02 each, for $8.46 in total.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>439</b><small>Follows or likes</small></div><div class="rs-tile stg" style="--n:7"><b>$0.02</b><small>Per follow or like</small></div><div class="rs-tile stg" style="--n:8"><b>$8.46</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>Page growth</b><small>Objective</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-growth.webp" width="1272" height="485" alt="Meta Ads Manager performance overview showing 439 follows or likes, $0.02 per follow or like and $8.46 spent" decoding="async"></div></div><span class="rs-badge">$0.02 per follow</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p2" aria-labelledby="rs-t2" aria-hidden="true" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Traffic</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">Traffic campaign</h3>
+    <span class="rs-big stg" style="--n:2">837</span>
+    <div class="rs-cap stg" style="--n:3">Facebook Page visits</div>
+    <div class="rs-hl stg" style="--n:4">Page visits for a cent each</div>
+    <p class="rs-txt stg" style="--n:5">A traffic campaign drove 837 Facebook Page visits at $0.01 each, for $5.00 in total.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>837</b><small>Page visits</small></div><div class="rs-tile stg" style="--n:7"><b>$0.01</b><small>Cost per result</small></div><div class="rs-tile stg" style="--n:8"><b>$5.00</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>Traffic</b><small>Objective</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-traffic.webp" width="1224" height="456" alt="Meta Ads Manager performance overview showing 837 Facebook Page visits, $0.01 cost per result and $5.00 spent" decoding="async"></div></div><span class="rs-badge">$0.01 per visit</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p3" aria-labelledby="rs-t3" aria-hidden="true" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Engagement</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">USA engagement test</h3>
+    <span class="rs-big stg" style="--n:2">198</span>
+    <div class="rs-cap stg" style="--n:3">post engagements</div>
+    <div class="rs-hl stg" style="--n:4">Engagement for a cent each</div>
+    <p class="rs-txt stg" style="--n:5">An engagement test aimed at the USA earned 198 post engagements at $0.01 each, for $1.88 in total.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>198</b><small>Post engagements</small></div><div class="rs-tile stg" style="--n:7"><b>$0.01</b><small>Per engagement</small></div><div class="rs-tile stg" style="--n:8"><b>$1.88</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>USA</b><small>Audience</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-engage.webp" width="1280" height="288" alt="Meta Ads Manager performance overview showing 198 post engagements, $0.01 per post engagement and $1.88 spent" decoding="async"></div></div><span class="rs-badge">$1.88 total</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p4" aria-labelledby="rs-t4" aria-hidden="true" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Messages</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">Messages, test A</h3>
+    <span class="rs-big stg" style="--n:2">8</span>
+    <div class="rs-cap stg" style="--n:3">conversations started</div>
+    <div class="rs-hl stg" style="--n:4">Conversations cost far more than clicks</div>
+    <p class="rs-txt stg" style="--n:5">Our first messaging test started 8 conversations at $0.46 each, for $3.67 in total. A benchmark that shaped how we budget.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>8</b><small>Conversations</small></div><div class="rs-tile stg" style="--n:7"><b>$0.46</b><small>Per conversation</small></div><div class="rs-tile stg" style="--n:8"><b>$3.67</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>Messages</b><small>Objective</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-msga.webp" width="991" height="453" alt="Meta Ads Manager performance overview showing 8 messaging conversations started, $0.46 per conversation and $3.67 spent" decoding="async"></div></div><span class="rs-badge">$0.46 per chat</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p5" aria-labelledby="rs-t5" aria-hidden="true" data-type="meta">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">Meta ads · Messages</span><span class="rs-pill cost">Under $10</span></div>
+    <h3 class="stg" style="--n:1">Messages, test B</h3>
+    <span class="rs-big stg" style="--n:2">14</span>
+    <div class="rs-cap stg" style="--n:3">conversations started</div>
+    <div class="rs-hl stg" style="--n:4">Test B beat test A</div>
+    <p class="rs-txt stg" style="--n:5">A second messaging test started 14 conversations at $0.35 each, for $4.88 in total, cheaper per conversation than test A.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>14</b><small>Conversations</small></div><div class="rs-tile stg" style="--n:7"><b>$0.35</b><small>Per conversation</small></div><div class="rs-tile stg" style="--n:8"><b>$4.88</b><small>Amount spent</small></div><div class="rs-tile stg" style="--n:9"><b>Messages</b><small>Objective</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Meta Ads Manager</span></div><div class="rs-shot"><img src="images/results-msgb.webp" width="1000" height="531" alt="Meta Ads Manager performance overview showing 14 messaging conversations started, $0.35 per conversation and $4.88 spent" decoding="async"></div></div><span class="rs-badge">$0.35 per chat</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p6" aria-labelledby="rs-t6" aria-hidden="true" data-type="seo">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">SEO</span><span class="rs-pill prog">In progress</span></div>
+    <h3 class="stg" style="--n:1">Website 1: blog and SEO</h3>
+    <span class="rs-big stg" style="--n:2">425</span>
+    <div class="rs-cap stg" style="--n:3">search clicks in 7 days</div>
+    <div class="rs-hl stg" style="--n:4">Blog and SEO optimisation, currently working</div>
+    <p class="rs-txt stg" style="--n:5">A 19.2% click-through rate and an average position of 7.8 means the site already shows on page one.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>2.22K</b><small>Impressions</small></div><div class="rs-tile stg" style="--n:7"><b>19.2%</b><small>CTR</small></div><div class="rs-tile stg" style="--n:8"><b>7.8</b><small>Avg position</small></div><div class="rs-tile stg" style="--n:9"><b>7 days</b><small>Search Console</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Google Search Console</span></div><div class="rs-shot"><img src="images/results-seo1.webp" width="952" height="603" alt="Google Search Console performance report showing 425 total clicks and 2.22K total impressions over 7 days" decoding="async"></div></div><span class="rs-badge">Avg position 7.8</span></div></div>
+</div>
+<div class="rs-panel" role="tabpanel" id="rs-p7" aria-labelledby="rs-t7" aria-hidden="true" data-type="seo">
+  <div class="rs-copy">
+    <div class="rs-chips stg" style="--n:0"><span class="rs-tag">SEO</span><span class="rs-pill prog">In progress</span></div>
+    <h3 class="stg" style="--n:1">Website 2: blog and SEO</h3>
+    <span class="rs-big stg" style="--n:2">1.49K</span>
+    <div class="rs-cap stg" style="--n:3">search clicks in 7 days</div>
+    <div class="rs-hl stg" style="--n:4">Another site already on page one</div>
+    <p class="rs-txt stg" style="--n:5">An 11.9% click-through rate and an average position of 7.2 mean this site also shows on page one.</p>
+    <div class="rs-tiles"><div class="rs-tile stg" style="--n:6"><b>12.5K</b><small>Impressions</small></div><div class="rs-tile stg" style="--n:7"><b>11.9%</b><small>CTR</small></div><div class="rs-tile stg" style="--n:8"><b>7.2</b><small>Avg position</small></div><div class="rs-tile stg" style="--n:9"><b>7 days</b><small>Search Console</small></div></div>
+  </div>
+  <div class="rs-vis"><div class="rs-orbit"></div><div class="rs-tilt"><div class="rs-frame"><div class="rs-win"><b></b><b></b><b></b><span>Google Search Console</span></div><div class="rs-shot"><img src="images/results-seo2.webp" width="891" height="645" alt="Google Search Console performance report showing 1.49K total clicks and 12.5K total impressions over 7 days" decoding="async"></div></div><span class="rs-badge">Avg position 7.2</span></div></div>
+</div>
+        </div>
+      </div>
+
+      <div class="rs-learn">
+        <div class="rs-label reveal">What we learned</div>
+        <div class="rs-lessons">
+          <div class="rs-lesson reveal"><h4>Cheap clicks are not customers</h4><p>A conversation cost 35 to 46 times more than a page visit or post engagement, because it is worth far more. We plan budgets around the goal, not the cheapest number.</p></div>
+          <div class="rs-lesson reveal"><h4>Test small, then scale</h4><p>Every campaign here cost under $10. That lets us find the winners before putting real money behind them.</p></div>
+          <div class="rs-lesson reveal"><h4>SEO compounds</h4><p>Both websites average around position 7 in Google, so they already show on page one. Next goal: push the best posts into the top 3.</p></div>
+        </div>
+        <div class="rs-cost reveal" id="rsCost">
+          <div><div class="rs-x"><span class="cnt">35</span>–<span class="cnt">46</span>×</div><p class="rs-xcap">more per conversation than per page visit or post engagement.</p></div>
+          <div class="rs-rows" role="img" aria-label="Cost per result in our tests: page visit $0.01, post engagement $0.01, follow or like $0.02, conversation test B $0.35, conversation test A $0.46"><div class="rs-row"><span>Page visit</span><span class="tr"><i style="--w:2.2%;--dl:0.0s"></i></span><b>$0.01</b></div><div class="rs-row"><span>Post engagement</span><span class="tr"><i style="--w:2.2%;--dl:0.12s"></i></span><b>$0.01</b></div><div class="rs-row"><span>Follow or like</span><span class="tr"><i style="--w:4.4%;--dl:0.24s"></i></span><b>$0.02</b></div><div class="rs-row hi"><span>Conversation, test B</span><span class="tr"><i style="--w:76%;--dl:0.36s"></i></span><b>$0.35</b></div><div class="rs-row hi"><span>Conversation, test A</span><span class="tr"><i style="--w:100%;--dl:0.48s"></i></span><b>$0.46</b></div></div>
+        </div>
+        <div class="rs-foot"><span>Screenshots from Meta Ads Manager and Google Search Console. Results vary by business, budget and market.</span><a href="contact.html" class="btn btn-primary">Want results like these? <span class="btn-arrow">→</span></a></div>
+      </div>
+    </div>
+  </section>
+
   <!-- ============ APPROACH ============ -->
-  <section class="section" style="padding-top:0;">
+  <section class="section" id="approach" style="padding-top:0;">
     <div class="wrap">
       <hr class="divider" style="margin-bottom:100px;">
       <div class="section-head reveal">
@@ -2707,6 +3125,43 @@ body{overflow-x:hidden}
   </section>
 
   <!-- ============ PRICING ============ -->
+  <!-- ============ BRANDS WE WORK WITH ============ -->
+  <section class="section br-sec" id="brands">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div class="eyebrow mono">
+          <svg class="x-mark" viewBox="0 0 24 24" width="14" height="14"><path d="M4 4L20 20M20 4L4 20" stroke="currentColor" stroke-width="3" fill="none"/></svg>
+          Brands we work with
+        </div>
+        <h2>Brands we're <span class="hl-orange">proud to build with.</span></h2>
+        <p>Growing businesses that trust us with their design, websites and marketing.</p>
+      </div>
+
+      <div class="br-grid">
+        <article class="br-card br-1 reveal">
+          <i class="shape a"></i>
+          <div class="br-top"><span>Brand 01</span><span class="live"><i></i>Working together</span></div>
+          <div class="br-mark" aria-label="Ziaraco"><span class="wd"><span class="l" style="--i:1">Z</span><span class="l" style="--i:2">I</span><span class="l" style="--i:3">A</span><span class="l" style="--i:4">R</span><span class="l" style="--i:5">A</span><span class="l" style="--i:6">C</span></span><span class="wd"><span class="l" style="--i:7">O</span></span></div>
+          <div class="br-foot"><span>UXerBlend × Ziaraco</span><a href="https://ziaraco.uxerblend.com" target="_blank" rel="noopener">Visit site <span aria-hidden="true">↗</span></a></div>
+        </article>
+        <article class="br-card br-2 reveal">
+          <i class="shape a"></i>
+          <div class="br-top"><span>Brand 02</span><span class="live"><i></i>Working together</span></div>
+          <div class="br-mark" aria-label="Sri Prasanna"><span class="orn" aria-hidden="true">✦ ✦ ✦</span><span class="wd"><span class="l" style="--i:1">S</span><span class="l" style="--i:2">r</span><span class="l" style="--i:3">i</span></span><span class="wd"><span class="l" style="--i:4">P</span><span class="l" style="--i:5">r</span><span class="l" style="--i:6">a</span><span class="l" style="--i:7">s</span><span class="l" style="--i:8">a</span><span class="l" style="--i:9">n</span><span class="l" style="--i:10">n</span><span class="l" style="--i:11">a</span></span></div>
+          <div class="br-foot"><span>UXerBlend × Sri Prasanna</span></div>
+        </article>
+        <article class="br-card br-3 reveal">
+          <i class="shape a"></i>
+          <div class="br-top"><span>Brand 03</span><span class="live"><i></i>Working together</span></div>
+          <div class="br-mark" aria-label="Lankaway Travel"><span class="wd"><span class="l" style="--i:1">l</span><span class="l" style="--i:2">a</span><span class="l" style="--i:3">n</span><span class="l" style="--i:4">k</span><span class="l" style="--i:5">a</span><span class="l" style="--i:6">w</span><span class="l" style="--i:7">a</span><span class="l" style="--i:8">y</span></span><span class="sub" aria-hidden="true">Travel</span><svg class="wave" viewBox="0 0 150 20" aria-hidden="true"><path pathLength="1" d="M2 12 C 14 2, 26 2, 38 10 S 62 18, 74 10 S 98 2, 110 10 S 134 18, 148 8"/></svg></div>
+          <div class="br-foot"><span>UXerBlend × Lankaway Travel</span></div>
+        </article>
+      </div>
+
+      <div class="br-mq" aria-hidden="true"><div class="br-mq-row"><span class="f">Ziaraco</span><i>×</i><span>Sri Prasanna</span><i>×</i><span class="f">Lankaway Travel</span><i>×</i><span class="f">Ziaraco</span><i>×</i><span>Sri Prasanna</span><i>×</i><span class="f">Lankaway Travel</span><i>×</i><span class="f">Ziaraco</span><i>×</i><span>Sri Prasanna</span><i>×</i><span class="f">Lankaway Travel</span><i>×</i><span class="f">Ziaraco</span><i>×</i><span>Sri Prasanna</span><i>×</i><span class="f">Lankaway Travel</span><i>×</i></div></div>
+    </div>
+  </section>
+
   <section class="section" id="pricing">
     <div class="wrap">
       <div class="section-head reveal">
@@ -2716,6 +3171,15 @@ body{overflow-x:hidden}
         </div>
         <h2>Thoughtful work. <span class="hl-orange">Straightforward investment.</span></h2>
         <p>Typical ranges for common project types. Every project kicks off with a short call to confirm scope before anything is finalized.</p>
+      </div>
+
+      <div class="pm-banner reveal">
+        <div>
+          <h3>Prefer to pay monthly?</h3>
+          <p>Ongoing design, web and marketing on a simple monthly subscription. Pick the plan that fits and we'll confirm scope on a quick call.</p>
+          <div class="pm-chips"><span>UX UI <b>$200</b></span><span>Web design &amp; update <b>$250</b></span><span>Digital marketing <b>$300</b></span></div>
+        </div>
+        <button type="button" class="btn btn-primary" data-open-plans>See monthly plans <span class="btn-arrow">→</span></button>
       </div>
 
       <div class="pricing-grid">
@@ -3330,6 +3794,132 @@ body{overflow-x:hidden}
   if(!('IntersectionObserver' in window)){ els.forEach(e=>e.classList.add('run')); return; }
   const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('run',e.isIntersecting)),{threshold:.35});
   els.forEach(e=>io.observe(e));
+})();
+</script>
+
+<script>
+(function(){
+  const sec=document.getElementById('results'); if(!sec) return;
+  const dash=document.getElementById('rsDash'), tabs=[...sec.querySelectorAll('.rs-tab')], panels=[...sec.querySelectorAll('.rs-panel')], list=sec.querySelector('.rs-list');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ease=t=>1-Math.pow(1-t,4);
+  function parse(txt){ const m=txt.match(/^([^0-9]*)([\d,]*\.?\d+)(.*)$/); if(!m) return null; const n=m[2]; return {pre:m[1],val:parseFloat(n.replace(/,/g,'')),dec:(n.split('.')[1]||'').length,comma:n.indexOf(',')>-1,suf:m[3]}; }
+  function fmt(p,v){ let s=v.toFixed(p.dec); if(p.comma){ const a=s.split('.'); s=a[0].replace(/\B(?=(\d{3})+(?!\d))/g,',')+(a[1]?'.'+a[1]:''); } return p.pre+s+p.suf; }
+  function count(el,delay,dur){
+    if(!el.dataset.final) el.dataset.final=el.textContent.trim();
+    const txt=el.dataset.final, p=parse(txt); if(el._raf) cancelAnimationFrame(el._raf);
+    if(!p||reduce){ el.textContent=txt; return; }
+    const t0=performance.now()+delay; el.textContent=fmt(p,0);
+    (function step(n){ const t=Math.min(1,Math.max(0,(n-t0)/dur)); el.textContent=fmt(p,p.val*ease(t)); if(t<1) el._raf=requestAnimationFrame(step); else el.textContent=txt; })(performance.now());
+  }
+  let cur=0;
+  function activate(i){
+    cur=i;
+    tabs.forEach((t,k)=>{ const on=k===i; t.classList.remove('active'); if(on){ void t.offsetWidth; t.classList.add('active'); } t.setAttribute('aria-selected',on?'true':'false'); t.tabIndex=on?0:-1; });
+    panels.forEach((p,k)=>{ const on=k===i; p.classList.remove('active'); if(on){ void p.offsetWidth; p.classList.add('active'); } p.setAttribute('aria-hidden',on?'false':'true'); });
+    dash.dataset.type=tabs[i].dataset.type;
+    const p=panels[i]; count(p.querySelector('.rs-big'),250,1400); p.querySelectorAll('.rs-tile b').forEach((b,j)=>count(b,500+j*90,1000));
+    if(window.innerWidth<=980){ const t=tabs[i]; list.scrollTo({left:t.offsetLeft-(list.clientWidth-t.clientWidth)/2,behavior:'smooth'}); }
+  }
+  tabs.forEach((t,i)=>{ t.addEventListener('click',()=>{ if(i!==cur) activate(i); });
+    t.addEventListener('keydown',e=>{ const k=e.key; if(['ArrowDown','ArrowRight','ArrowUp','ArrowLeft'].includes(k)){ e.preventDefault(); const n=(i+(k==='ArrowDown'||k==='ArrowRight'?1:-1)+tabs.length)%tabs.length; activate(n); tabs[n].focus(); } });
+    t.querySelector('.bar').addEventListener('animationend',e=>{ if(e.animationName==='rsBar'&&t.classList.contains('active')) activate((i+1)%tabs.length); }); });
+  /* pointer tilt */
+  if(!reduce) {
+    dash.addEventListener('pointermove',e=>{ const r=dash.getBoundingClientRect(); const nx=(e.clientX-r.left)/r.width-.5, ny=(e.clientY-r.top)/r.height-.5; dash.style.setProperty('--ry',(nx*14).toFixed(2)+'deg'); dash.style.setProperty('--rx',(-ny*10).toFixed(2)+'deg'); });
+    dash.addEventListener('pointerleave',()=>{ dash.style.setProperty('--ry','0deg'); dash.style.setProperty('--rx','0deg'); });
+  }
+  /* visibility: restart story when first seen, pause when off-screen */
+  let started=false;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(es=>es.forEach(e=>{ const on=e.isIntersecting; sec.classList.toggle('off',!on); if(on&&!started){ started=true; activate(0); } }),{threshold:.2}).observe(dash);
+    const cost=document.getElementById('rsCost');
+    new IntersectionObserver((es,o)=>es.forEach(e=>{ if(e.isIntersecting){ cost.classList.add('in'); cost.querySelectorAll('.cnt').forEach((c,j)=>count(c,200+j*150,1500)); o.disconnect(); } }),{threshold:.35}).observe(cost);
+  } else { document.getElementById('rsCost').classList.add('in'); activate(0); }
+})();
+</script>
+
+<div class="pm" id="plansModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle" aria-hidden="true">
+  <div class="pm-backdrop" data-close></div>
+  <div class="pm-panel" tabindex="-1">
+    <button type="button" class="pm-close" data-close aria-label="Close monthly plans">×</button>
+    <div class="pm-head">
+      <span class="pm-eyebrow"><i></i>Monthly plans</span>
+      <h2 id="pmTitle">Design &amp; growth, <em>on subscription.</em></h2>
+      <p>Predictable monthly pricing for ongoing work. Choose a plan and we'll confirm the exact scope with you on a quick call before we begin.</p>
+    </div>
+    <div class="pm-grid">
+        <div class="pm-card" style="--c:var(--orange);--i:0">
+          <div class="pm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
+          <h3>UX / UI Design</h3>
+          <p class="pm-for">Best for apps, products and startups</p>
+          <div class="pm-from">Starting from</div>
+          <div class="pm-price"><span class="pm-dollar">$</span><span class="amt" data-val="200">200</span><span class="per">/ month</span></div>
+          <ul class="pm-feats"><li style="--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Ongoing UI/UX design for web &amp; mobile apps</span></li><li style="--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Wireframes and clickable prototypes</span></li><li style="--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Design system upkeep</span></li><li style="--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Regular design reviews</span></li></ul>
+          <a href="contact.html?plan=ux" class="pm-cta">Choose this plan <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="pm-card" style="--c:var(--teal);--i:1">
+          <div class="pm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg></div>
+          <h3>Web Design &amp; Updates</h3>
+          <p class="pm-for">Best for businesses with a website</p>
+          <div class="pm-from">Starting from</div>
+          <div class="pm-price"><span class="pm-dollar">$</span><span class="amt" data-val="250">250</span><span class="per">/ month</span></div>
+          <ul class="pm-feats"><li style="--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Website design and refreshes</span></li><li style="--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Monthly content and layout updates</span></li><li style="--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Speed, SEO and accessibility upkeep</span></li><li style="--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Fixes and small improvements</span></li></ul>
+          <a href="contact.html?plan=web" class="pm-cta">Choose this plan <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="pm-card" style="--c:var(--terracotta);--i:2">
+          <div class="pm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v3a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 9a4 4 0 0 1 0 6M18 6a8 8 0 0 1 0 12"/></svg></div>
+          <h3>Digital Marketing</h3>
+          <p class="pm-for">Best for brands ready to grow</p>
+          <div class="pm-from">Starting from</div>
+          <div class="pm-price"><span class="pm-dollar">$</span><span class="amt" data-val="300">300</span><span class="per">/ month</span></div>
+          <ul class="pm-feats"><li style="--k:0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Social media marketing</span></li><li style="--k:1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Meta (Facebook &amp; Instagram) ad campaign setup</span></li><li style="--k:2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Audience targeting and ad creatives</span></li><li style="--k:3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12l5 5L20 6"/></svg><span>Monthly performance reports</span></li></ul>
+          <a href="contact.html?plan=marketing" class="pm-cta">Choose this plan <span aria-hidden="true">→</span></a>
+        </div>
+        </div>
+    <div class="pm-foot">
+      <span>Prices are starting prices per month. Final scope is confirmed before work begins. Ad spend is paid separately.</span>
+      <a href="contact.html">Need something custom? Start a project →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  const m=document.getElementById('plansModal'); if(!m) return;
+  const panel=m.querySelector('.pm-panel'), header=document.getElementById('siteHeader');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let last=null, timer=0;
+  const ease=t=>1-Math.pow(1-t,4);
+  function count(el,delay){
+    const v=+el.dataset.val; if(reduce){ el.textContent=v; return; }
+    el.textContent='0'; const t0=performance.now()+delay;
+    (function step(n){ const t=Math.min(1,Math.max(0,(n-t0)/1000)); el.textContent=Math.round(v*ease(t)); if(t<1) requestAnimationFrame(step); })(performance.now());
+  }
+  function open(){
+    clearTimeout(timer); last=document.activeElement;
+    const sw=window.innerWidth-document.documentElement.clientWidth;
+    document.documentElement.classList.add('pm-lock'); document.body.style.paddingRight=sw+'px'; if(header) header.style.right=sw+'px';
+    m.classList.add('open'); m.setAttribute('aria-hidden','false'); void m.offsetWidth;
+    requestAnimationFrame(()=>{ m.classList.add('show'); panel.scrollTop=0; panel.focus({preventScroll:true}); });
+    m.querySelectorAll('.amt').forEach((a,i)=>count(a,300+i*130));
+  }
+  function close(){
+    m.classList.remove('show'); m.setAttribute('aria-hidden','true');
+    timer=setTimeout(()=>{ m.classList.remove('open'); document.documentElement.classList.remove('pm-lock'); document.body.style.paddingRight=''; if(header) header.style.right=''; if(last&&last.focus) last.focus({preventScroll:true}); },reduce?0:480);
+  }
+  document.querySelectorAll('[data-open-plans]').forEach(b=>b.addEventListener('click',e=>{ e.preventDefault(); open(); }));
+  m.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',close));
+  document.addEventListener('keydown',e=>{
+    if(!m.classList.contains('open')) return;
+    if(e.key==='Escape'){ close(); return; }
+    if(e.key==='Tab'){ const f=[...panel.querySelectorAll('a[href],button:not([disabled])')].filter(x=>x.offsetParent!==null); if(!f.length) return; const first=f[0], lastEl=f[f.length-1];
+      if(e.shiftKey&&(document.activeElement===first||document.activeElement===panel)){ e.preventDefault(); lastEl.focus(); } else if(!e.shiftKey&&document.activeElement===lastEl){ e.preventDefault(); first.focus(); } }
+  });
+  m.querySelectorAll('.pm-card').forEach(c=>c.addEventListener('pointermove',e=>{ const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px'); }));
+  if(location.hash==='#plans') setTimeout(open,500);
+  /* brand cards: pointer spotlight */
+  document.querySelectorAll('.br-card').forEach(c=>c.addEventListener('pointermove',e=>{ const r=c.getBoundingClientRect(); c.style.setProperty('--mx',(e.clientX-r.left)+'px'); c.style.setProperty('--my',(e.clientY-r.top)+'px'); }));
 })();
 </script>
 </body>

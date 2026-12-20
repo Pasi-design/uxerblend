@@ -146,6 +146,11 @@ canvas#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:non
 @media(max-width:560px){.frow{grid-template-columns:1fr;gap:0}.btn-send{width:100%}}
 @media(prefers-reduced-motion:reduce){.route .trail{animation:none;stroke-dashoffset:0}.rt-chip,.rt-end:before,.rt-end:after,.rt-end span,.rt-sent{animation:none}.rt-sent{opacity:1}.ic .live{animation:none}}
 
+.planpick{display:flex;align-items:center;gap:12px;margin:0 0 20px;padding:13px 16px;border-radius:16px;background:linear-gradient(135deg,rgba(244,120,29,.12),rgba(244,120,29,.03));border:1px solid rgba(244,120,29,.45);font-size:14px;animation:okIn .6s var(--ease) both}
+.planpick .pd{width:9px;height:9px;border-radius:50%;background:var(--orange);flex-shrink:0;animation:fgLive 1.8s infinite}
+.planpick b{font-family:'Space Grotesk',sans-serif}
+.planpick button{margin-left:auto;width:28px;height:28px;border-radius:50%;border:0;background:rgba(20,20,20,.08);cursor:pointer;font-size:16px;line-height:1}
+.planpick button:hover{background:var(--ink);color:#fff}
 </style>
 <script type="application/ld+json">
 {
@@ -445,6 +450,17 @@ canvas#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:non
   /* counter */
   const msg=$('#fMsg'), cnt=$('#cnt');
   msg.addEventListener('input',()=>cnt.textContent=msg.value.length+' / 1000');
+  /* monthly plan preselect (?plan=ux|web|marketing) */
+  (function(){
+    const plans={ux:{n:'UX / UI Design',p:200,chip:0},web:{n:'Web Design & Updates',p:250,chip:1},marketing:{n:'Digital Marketing',p:300,chip:4}};
+    const key=new URLSearchParams(location.search).get('plan'), pl=plans[key]; if(!pl) return;
+    const chip=$$('#svcChips .chip')[pl.chip]; if(chip) chip.setAttribute('aria-pressed','true');
+    const note=document.createElement('div'); note.className='planpick';
+    note.innerHTML='<span class="pd"></span><span><b>'+pl.n+' monthly plan</b> · from $'+pl.p+'/month</span><button type="button" aria-label="Remove plan">×</button>';
+    form.insertBefore(note,form.firstChild);
+    note.querySelector('button').addEventListener('click',()=>{ note.remove(); if(chip) chip.setAttribute('aria-pressed','false'); });
+    if(!msg.value){ msg.value="I'm interested in the "+pl.n+" monthly plan (starting from $"+pl.p+"/month). "; msg.dispatchEvent(new Event('input')); }
+  })();
 
   /* validation */
   const fields={ name:{el:$('#fName'),ok:v=>v.trim().length>1}, email:{el:$('#fEmail'),ok:v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim())}, msg:{el:msg,ok:v=>v.trim().length>=10} };
